@@ -1,6 +1,7 @@
 ---
 title: Da construção à avaliação de artefatos de software
 lang: pt-BR
+permalink: /
 ---
 
 # Da construção à avaliação de artefatos de software
