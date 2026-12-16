@@ -37,7 +37,7 @@ Analisei as diretrizes da trilha de avaliação de artefatos da *IEEE Internatio
 
 Desenvolvi o KeyAudit para apoiar a revisão de chaves SSH autorizadas em contas locais Linux. A ferramenta compara as chaves públicas encontradas com uma lista de referência e registra quais são reconhecidas, quais precisam de revisão e quais alvos ficaram sem leitura. O projeto evoluiu de uma demonstração offline com dados fictícios para uma coleta remota via SSH, em modo somente leitura, testada em dois servidores Linux. Incluí a cobertura da coleta no relatório para indicar quais alvos foram efetivamente verificados.
 
-[Repositório e demonstração offline](https://github.com/ruiribeirotk/keyaudit) · [Apresentação do KeyAudit (PDF)](entregas/keyaudit_slides4all/KeyAudit_Slides4All_Rui_10min.pdf) · [KeyAudit - De Quem É Essa Chave?](entregas/keyaudit_slides4all/keyaudit-de-quem-eh-essa-chave.mp3)
+[Repositório e demonstração offline](https://github.com/ruiribeirotk/keyaudit) · [Apresentação do KeyAudit (PDF)](entregas/keyaudit_slides4all/KeyAudit_Slides4All_Rui_10min.pdf) · [Música do KeyAudit - De Quem É Essa Chave? (MP3)](entregas/keyaudit_slides4all/keyaudit-de-quem-eh-essa-chave.mp3)
 
 ### Comparação dos processos de avaliação do SBSeg, ICSE e USENIX Security
 
