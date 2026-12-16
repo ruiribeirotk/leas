@@ -1,0 +1,12 @@
+CONFERÊNCIA FINAL
+Referência SHA-256: d46890718f88123dc9676cb373f07193ec602f213067d6431b79b62ca282b916
+Os 106 IDs originais (80 atividades e 26 decisões) e seus textos correspondem ao documento fornecido.
+P1: 23 atividades e 7 decisões originais; 3 pranchas.
+P2: 24 atividades e 8 decisões originais; 4 pranchas.
+P3: 33 atividades e 11 decisões originais; 5 pranchas.
+Quatro decisões auxiliares Pn-Ixx identificadas separadamente; não substituem IDs do documento.
+Nós alcançáveis a partir da entrada de cada prancha; referências de setas existentes; decisões com saídas alternativas; encerramentos explícitos.
+15 SVG e 3 arquivos diagrams.net com XML válido; 15 PNG íntegros.
+Inspeção visual das 12 pranchas e de trechos ampliados de seletores e retornos.
+Verificação estrutural não constitui validação institucional pelos comitês.
+Word de referência somente lido; nenhum diagrama incorporado.

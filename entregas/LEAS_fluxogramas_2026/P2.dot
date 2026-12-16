@@ -1,0 +1,158 @@
+digraph P2 {
+graph [rankdir=TB, compound=true];
+node [fontname="Arial", shape=box];
+subgraph "cluster_P2.1" {
+label="P2.1 Participação e modalidades de candidatura";
+subgraph "cluster_P2.1_0" {
+label="Autores";
+"P2.1_E1" [label="E1\nInício: trabalho científico potencialmente elegível",shape=box];
+"P2.1_P2-D01" [label="P2-D01\nOs autores desejam participar?",shape=diamond];
+"P2.1_E2" [label="E2\nFim: sem participação",shape=box];
+"P2.1_P2-A01" [label="P2-A01\nIdentificar a modalidade de candidatura.",shape=box];
+"P2.1_P2-D02" [label="P2-D02\nO trabalho foi aceito em trilha elegível do ICSE 2026?",shape=diamond];
+"P2.1_C1" [label="C1\nSim: continua em P2.2 — avaliação regular",shape=box];
+"P2.1_P2-D03" [label="P2-D03\nO trabalho anterior é elegível para validação de resultados?",shape=diamond];
+"P2.1_E3" [label="E3\nFim: trabalho não elegível",shape=box];
+"P2.1_C2" [label="C2\nSim: continua em P2.4 — validação de resultados",shape=box];
+}
+subgraph "cluster_P2.1_1" {
+label="Coordenação";
+}
+subgraph "cluster_P2.1_2" {
+label="Avaliadores";
+}
+"P2.1_E1" -> "P2.1_P2-D01" [label=""];
+"P2.1_P2-D01" -> "P2.1_E2" [label="Não"];
+"P2.1_P2-D01" -> "P2.1_P2-A01" [label="Sim"];
+"P2.1_P2-A01" -> "P2.1_P2-D02" [label=""];
+"P2.1_P2-D02" -> "P2.1_C1" [label="Sim"];
+"P2.1_P2-D02" -> "P2.1_P2-D03" [label="Não"];
+"P2.1_P2-D03" -> "P2.1_E3" [label="Não"];
+"P2.1_P2-D03" -> "P2.1_C2" [label="Sim"];
+}
+subgraph "cluster_P2.2" {
+label="P2.2 Preparação e submissão regular";
+subgraph "cluster_P2.2_0" {
+label="Autores";
+"P2.2_C3" [label="C3\nEntrada de P2.1 — artigo recém-aceito elegível",shape=box];
+"P2.2_P2-A02" [label="P2-A02\nSelecionar os selos pretendidos.",shape=box];
+"P2.2_P2-D04" [label="P2-D04\nO artefato é executável?",shape=diamond];
+"P2.2_P2-D05" [label="P2-D05\nO artefato exige software ou ferramentas não triviais?",shape=diamond];
+"P2.2_X1" [label="X1\nPreparar container ou máquina virtual [I3]",shape=box];
+"P2.2_X2" [label="X2\nPreparar empacotamento executável apropriado [I3]",shape=box];
+"P2.2_X3" [label="X3\nPreparar dados e documentos não executáveis [I3]",shape=box];
+"P2.2_P2-A03" [label="P2-A03\nPreparar o artefato executável ou não executável.",shape=box];
+"P2.2_P2-A04" [label="P2-A04\nDisponibilizar o artefato em repositório arquivístico.",shape=box];
+"P2.2_P2-A05" [label="P2-A05\nElaborar documentação e licença.",shape=box];
+"P2.2_P2-A06" [label="P2-A06\nElaborar o resumo da candidatura.",shape=box];
+"P2.2_P2-A07" [label="P2-A07\nRegistrar a candidatura no HotCRP.",shape=box];
+"P2.2_P2-A08" [label="P2-A08\nCompletar a submissão no prazo estabelecido.",shape=box];
+}
+subgraph "cluster_P2.2_1" {
+label="Coordenação";
+"P2.2_P2-A09" [label="P2-A09\nEncaminhar a candidatura aos avaliadores.",shape=box];
+}
+subgraph "cluster_P2.2_2" {
+label="Avaliadores";
+"P2.2_C4" [label="C4\nContinua em P2.3 — revisão iterativa",shape=box];
+}
+"P2.2_C3" -> "P2.2_P2-A02" [label=""];
+"P2.2_P2-A02" -> "P2.2_P2-D04" [label=""];
+"P2.2_P2-D04" -> "P2.2_P2-D05" [label="Sim"];
+"P2.2_P2-D04" -> "P2.2_X3" [label="Não"];
+"P2.2_P2-D05" -> "P2.2_X1" [label="Sim"];
+"P2.2_P2-D05" -> "P2.2_X2" [label="Não"];
+"P2.2_X1" -> "P2.2_P2-A03" [label=""];
+"P2.2_X2" -> "P2.2_P2-A03" [label=""];
+"P2.2_X3" -> "P2.2_P2-A03" [label=""];
+"P2.2_P2-A03" -> "P2.2_P2-A04" [label=""];
+"P2.2_P2-A04" -> "P2.2_P2-A05" [label=""];
+"P2.2_P2-A05" -> "P2.2_P2-A06" [label=""];
+"P2.2_P2-A06" -> "P2.2_P2-A07" [label=""];
+"P2.2_P2-A07" -> "P2.2_P2-A08" [label=""];
+"P2.2_P2-A08" -> "P2.2_P2-A09" [label=""];
+"P2.2_P2-A09" -> "P2.2_C4" [label=""];
+}
+subgraph "cluster_P2.3" {
+label="P2.3 Revisão iterativa e decisão dos selos";
+subgraph "cluster_P2.3_0" {
+label="Autores";
+"P2.3_P2-A15" [label="P2-A15\nResponder e realizar modificações solicitadas.",shape=box];
+}
+subgraph "cluster_P2.3_1" {
+label="Coordenação";
+"P2.3_P2-A19" [label="P2-A19\nNotificar os autores.",shape=box];
+"P2.3_E4" [label="E4\nFim: notificação e resultado de Available / Reusable",shape=box];
+}
+subgraph "cluster_P2.3_2" {
+label="Avaliadores";
+"P2.3_C5" [label="C5\nEntrada de P2.2 — Available e/ou Reusable",shape=box];
+"P2.3_P2-A10" [label="P2-A10\nExaminar artigo e documentação.",shape=box];
+"P2.3_P2-I01" [label="P2-I01\nAvailable solicitado? [I4]",shape=diamond];
+"P2.3_P2-A11" [label="P2-A11\nVerificar critérios de disponibilidade, quando solicitado.",shape=box];
+"P2.3_P2-I02" [label="P2-I02\nReusable solicitado? [I4]",shape=diamond];
+"P2.3_P2-A12" [label="P2-A12\nVerificar funcionalidade, quando aplicável.",shape=box];
+"P2.3_P2-A13" [label="P2-A13\nVerificar qualidade da documentação e da estrutura.",shape=box];
+"P2.3_P2-D06" [label="P2-D06\nExistem problemas que demandam intervenção dos autores?",shape=diamond];
+"P2.3_P2-A14" [label="P2-A14\nSolicitar esclarecimentos ou modificações.",shape=box];
+"P2.3_P2-D07" [label="P2-D07\nOs ajustes foram disponibilizados dentro do período de revisão?",shape=diamond];
+"P2.3_P2-A16" [label="P2-A16\nReavaliar os elementos alterados.",shape=box];
+"P2.3_P2-A17" [label="P2-A17\nDeterminar atendimento aos critérios aplicáveis.",shape=box];
+"P2.3_P2-D08" [label="P2-D08\nOs critérios do selo pretendido foram atendidos?",shape=diamond];
+"P2.3_X4" [label="X4\nRegistrar atendimento do selo atual",shape=box];
+"P2.3_X5" [label="X5\nRegistrar não atendimento do selo atual",shape=box];
+"P2.3_P2-A18" [label="P2-A18\nConsolidar o resultado da avaliação.",shape=box];
+}
+"P2.3_C5" -> "P2.3_P2-A10" [label=""];
+"P2.3_P2-D06" -> "P2.3_P2-A14" [label="Sim e janela aberta [I5]"];
+"P2.3_P2-D06" -> "P2.3_P2-A17" [label="Não / janela encerrada [I5]"];
+"P2.3_P2-A14" -> "P2.3_P2-A15" [label="Somente alterações solicitadas"];
+"P2.3_P2-A15" -> "P2.3_P2-D07" [label=""];
+"P2.3_P2-D07" -> "P2.3_P2-A16" [label="Sim"];
+"P2.3_P2-D07" -> "P2.3_P2-A17" [label="Não: evidências disponíveis"];
+"P2.3_P2-A16" -> "P2.3_P2-D06" [label=""];
+"P2.3_P2-A17" -> "P2.3_P2-D08" [label="Para cada selo solicitado [I6]"];
+"P2.3_P2-D08" -> "P2.3_X4" [label="Sim"];
+"P2.3_P2-D08" -> "P2.3_X5" [label="Não"];
+"P2.3_X4" -> "P2.3_P2-A18" [label=""];
+"P2.3_X5" -> "P2.3_P2-A18" [label=""];
+"P2.3_P2-A18" -> "P2.3_P2-A17" [label="Outro selo solicitado [I6]"];
+"P2.3_P2-A18" -> "P2.3_P2-A19" [label="Todos julgados [I6]"];
+"P2.3_P2-A19" -> "P2.3_E4" [label=""];
+"P2.3_P2-A10" -> "P2.3_P2-I01" [label=""];
+"P2.3_P2-I01" -> "P2.3_P2-A11" [label="Sim"];
+"P2.3_P2-I01" -> "P2.3_P2-I02" [label="Não"];
+"P2.3_P2-A11" -> "P2.3_P2-I02" [label=""];
+"P2.3_P2-I02" -> "P2.3_P2-A12" [label="Sim: exercer conforme natureza"];
+"P2.3_P2-I02" -> "P2.3_P2-D06" [label="Não"];
+"P2.3_P2-A12" -> "P2.3_P2-A13" [label="Executável: executar; não executável: inspecionar"];
+"P2.3_P2-A13" -> "P2.3_P2-D06" [label=""];
+}
+subgraph "cluster_P2.4" {
+label="P2.4 Subprocesso de validação de resultados anteriores";
+subgraph "cluster_P2.4_0" {
+label="Autores";
+"P2.4_C6" [label="C6\nEntrada de P2.1 — trabalho anterior elegível",shape=box];
+"P2.4_P2-A20" [label="P2-A20\nIdentificar trabalho anterior elegível.",shape=box];
+"P2.4_P2-A21" [label="P2-A21\nIdentificar publicação independente de reprodução ou replicação.",shape=box];
+"P2.4_P2-A22" [label="P2-A22\nElaborar e submeter a justificativa da candidatura.",shape=box];
+}
+subgraph "cluster_P2.4_1" {
+label="Coordenação";
+"P2.4_P2-A24" [label="P2-A24\nConsolidar e comunicar o resultado.",shape=box];
+"P2.4_E5" [label="E5\nFim: reconhecimento concedido ou não concedido",shape=box];
+}
+subgraph "cluster_P2.4_2" {
+label="Avaliadores";
+"P2.4_P2-A23" [label="P2-A23\nExaminar as evidências da candidatura.",shape=box];
+"P2.4_X6" [label="X6\nJulgar Reproduced e/ou Replicated com a publicação independente; procedimento interno abstrato [L2]",shape=box];
+}
+"P2.4_C6" -> "P2.4_P2-A20" [label=""];
+"P2.4_P2-A20" -> "P2.4_P2-A21" [label=""];
+"P2.4_P2-A21" -> "P2.4_P2-A22" [label=""];
+"P2.4_P2-A22" -> "P2.4_P2-A23" [label=""];
+"P2.4_P2-A23" -> "P2.4_X6" [label=""];
+"P2.4_X6" -> "P2.4_P2-A24" [label=""];
+"P2.4_P2-A24" -> "P2.4_E5" [label=""];
+}
+}

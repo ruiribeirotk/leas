@@ -1,0 +1,70 @@
+FLUXOGRAMAS LEAS — AVALIAÇÃO DE ARTEFATOS CIENTÍFICOS, EDIÇÕES 2026
+Referência: LEAS_avaliacao_artefatos_SBSeg_ICSE_USENIX_v2_modelagem.docx
+Data de elaboração: 6 de dezembro de 2026.
+
+1. CONTEÚDO E LEITURA
+Três diagramas integrais (P1_integral, P2_integral e P3_integral), em SVG e PNG.
+Doze pranchas de detalhe, também em SVG e PNG:
+P1.1: elegibilidade e submissão; P1.2: primeira rodada; P1.3: rebuttal e decisão.
+P2.1: modalidades; P2.2: preparação regular; P2.3: revisão iterativa; P2.4: validação de resultados anteriores.
+P3.1: Ciência Aberta; P3.2: Phase-1; P3.3: preparação e kick the tires; P3.4: revisão técnica; P3.5: acordo e finalização.
+As visões integrais reúnem as pranchas de cada processo. Os conectores declaram explicitamente a prancha de destino. Para leitura em tela, prefira as pranchas de detalhe ou amplie o SVG. Os diagramas integrais são altos; reduzi-los a uma única folha A4 prejudica a leitura.
+
+Fontes editáveis:
+- P1.drawio, P2.drawio, P3.drawio: abrir em diagrams.net; cada prancha é uma página editável, com raias, formas e conexões.
+- P1.dot, P2.dot, P3.dot: fonte Graphviz com os mesmos nós, textos e conexões; o layout automático de Graphviz pode diferir dos SVG entregues.
+- fluxogramas_fonte.json: fonte estruturada comum dos diagramas.
+- renderizar.py: regenera os SVG a partir do JSON, usando somente a biblioteca padrão do Python 3. Os PNG são exportações raster dos SVG.
+- rastreabilidade.csv: textos, responsabilidade, localização e saídas das atividades; inclui as quatro decisões auxiliares sobre selos solicitados.
+- verificacao.txt: conferência estrutural e documental.
+- indice.html: navegação local entre imagens, vetores e fontes.
+
+2. NOTAÇÃO E RESPONSABILIDADES
+Convenções de fluxograma, sem pretensão de conformidade integral com BPMN.
+Retângulo: atividade. Losango: decisão. Documento com base ondulada: atividade que produz registro documental. Cápsula: início/fim ou marco. Paralelogramo: saída final. Barras laterais: conector para outra prancha. Setas: sequência, condição ou retorno.
+Os códigos Pn-Axx e Pn-Dxx preservam os 80 IDs de atividades e os 26 IDs de decisões da seção 5 do documento. Os próprios IDs e a decomposição já são construções analíticas da modelagem, não enumerações oficiais dos eventos.
+Pn-Ixx identifica uma decisão auxiliar de representação; não aumenta o total de decisões originais. C, E e X são identificadores locais de conectores, eventos e operações auxiliares, únicos dentro de cada prancha. Não são novos IDs do documento.
+As raias representam responsabilidade, não simultaneidade. No P3, a quarta raia separa revisores científicos dos avaliadores de artefatos/AEC. O HotCRP é ferramenta, não ator. O comitê do ICSE (P2-A18) e as deliberações do AEC ficam na raia dos avaliadores. A alocação de decisões não atribuídas nominalmente no documento é uma interpretação operacional [I7].
+A ordem gráfica de verificações independentes serve à leitura; não impõe hierarquia ou execução temporal rígida entre selos.
+
+3. ENTRADAS, LIMITES E RESULTADOS
+P1 — Entrada: aceite do artigo na Trilha Principal ou seleção da ferramenta, artigo, artefato, README, selos pretendidos e apêndice condicional. A participação é facultativa na Trilha Principal e obrigatória no Salão de Ferramentas. D/F/S/R são percorridos como candidatos; somente os solicitados são examinados. A r1 produz parecer inicial. O rebuttal é etapa formal no caminho principal. A r2 produz decisão por selo; o resultado pode ser total, parcial ou sem concessão. Não se deduz perda do aceite do artigo a partir da falha de um selo.
+P2 — Entrada regular: trabalho recém-aceito em trilha elegível, pacote, artigo, README, licença, resumo e selos pretendidos. Available e Reusable são candidaturas distintas; o nível Functional não é candidatura independente nem prêmio de consolação. Funcionalidade é exercida de acordo com a natureza executável ou não executável. O arquivamento público e persistente é especialmente requisito de Available. P2-A04 foi preservada como atividade da modelagem; sua aplicação não deve ser lida como um novo requisito universal além da chamada. A revisão só permite alterações solicitadas. Saída: notificação e julgamento dos selos pedidos.
+P2 — Entrada complementar: trabalho anterior elegível, publicação independente de reprodução/replicação e justificativa. P2.4 examina essa evidência, sem substituir o procedimento por uma nova reprodução experimental executada pelos revisores. Saída: reconhecimento ou não reconhecimento de Reproduced/Replicated.
+P3 — Entrada: declaração de Ciência Aberta, compromissos e restrições; depois do aceite, artefatos e links persistentes para Phase-1. Restrição parcial aceita não dispensa a verificação dos artefatos restantes. Phase-1 verifica conformidade no prazo e pode resultar em Available ou revogação do aceite. Camera-ready do artigo precede a preparação da Phase-2. Esta é facultativa e atualiza a submissão existente. Entradas adicionais: pacote, apêndice e selos pretendidos. Há verificação preliminar, interação cooperativa, pareceres individuais e acordo sobre os selos. Somente a concessão de pelo menos um selo adicional conduz a P3-A30–A33. Saídas: sem selos adicionais ou versão final arquivada, apêndice e reconhecimento adicional. Os prazos absolutos não foram acrescentados à modelagem.
+
+4. INFERÊNCIAS EXPLICITADAS NOS DIAGRAMAS
+[I1] O seletor de candidatos D/F/S/R e a condição de término após percorrer os quatro organizam P1-D04 e P1-A10–A13 sem criar uma sequência obrigatória de obtenção. Cada candidato é percorrido uma vez por passagem. A ordem D/F/S/R é expositiva.
+[I2] A comunicação da r1 é condensada em um ciclo de dúvidas/respostas. Seu fechamento conduz ao parecer inicial e ao rebuttal; não representa perguntas ilimitadas, prazo novo ou terceira rodada.
+[I3] As ações auxiliares de empacotamento expandem as saídas de P2-D04/D05 e integram a preparação de P2-A03. Não são novas exigências institucionais.
+[I4] P2-I01/I02 e P3-I01/I02 tornam explícito o desvio de critérios não solicitados. Não são decisões adicionais da contagem original. Os diagramas pressupõem ao menos um selo solicitado na candidatura correspondente. A natureza executável determina como exercer o artefato, sem transformar um conjunto de dados em software executável.
+[I5] O encerramento da janela de revisão interrompe novas interações e leva ao julgamento com as evidências disponíveis. É uma formalização da modelagem; não se inventa tolerância a atraso ou prazo específico.
+[I6] A repetição do julgamento/registro por selo solicitado representa a possibilidade de resultados distintos na mesma candidatura. Não estabelece votação nem uma nova rodada de revisão.
+[I7] O marco de condições definidas, o posicionamento das decisões nas raias e a ligação com a avaliação após o aceite são escolhas de representação. O aceite científico é pré-condição, não resultado atribuído ao AEC. A revisão científica completa está fora do escopo.
+[I8] Problemas preliminares corrigidos retornam à verificação; impedimentos não resolvidos no prazo seguem para julgamento com as evidências disponíveis. A documentação não define procedimento autônomo de rejeição na etapa kick the tires; não foi inventado um. A passagem à análise técnica não significa que o impedimento tenha sido resolvido ou que o selo será concedido.
+[I9] Na ausência de divergência, a consolidação das propostas é representada por operação auxiliar. Havendo divergência, P3-A28 trata discussão e acordo. Não se presume unanimidade, maioria, arbitragem ou número de revisores.
+[I10] O caminho de exigência de disponibilização pode retornar à declaração revisada, se atendida, ou terminar em rejeição científica. Esse retorno operacionaliza a alternativa de P3-D02; procedimento, número de tentativas e eventual nova submissão não são especificados. Não se representa aceite automático após a atualização.
+
+5. LACUNAS E RESSALVAS DOCUMENTAIS
+[L1] SBSeg: regra interna de alocação/votação e consequências de não obter selo no Salão de Ferramentas não estão detalhadas. Não foram acrescentadas. Não há loop infinito de esclarecimentos nem prazo de resposta criado.
+[L2] ICSE: a chamada não detalha a distribuição e a deliberação interna, sobretudo na candidatura de resultados anteriores. P2-A23 permanece abstrata. A definição de Functional não confirma candidatura autônoma ou concessão automática em caso de insucesso no Reusable. A chamada alterna 72 horas e três dias úteis: usa-se o prazo estabelecido, sem equiparar as expressões.
+[L3] USENIX: as alternativas de exigir disponibilização ou rejeitar um artigo diante de justificativa insuficiente são preservadas, mas a revisão científica, seus trâmites e a solução da exigência não estão integralmente modelados. O retorno indicado é inferência [I10].
+[L4] USENIX: o caminho não sujeito à disponibilidade encerra o fluxo obrigatório como não aplicável. A elegibilidade desse caso excepcional para Phase-2 não está operacionalizada no documento; não foi inferida dispensa ampla ou ingresso automático na Phase-2.
+[L5] USENIX: há discussão para acordo; desempate e regra interna de decisão não estão explicitados. O fluxo não inventa uma votação. Impedimentos preliminares persistentes seguem tratamento abstrato [I8].
+Os modelos são documentais e não foram validados pelos comitês. A produção destes fluxogramas não incluiu nova verificação das páginas oficiais: representa fielmente a versão 2 fornecida, com as inferências acima. As referências abaixo foram transcritas do documento, sem alegação de acesso novo nesta etapa.
+
+6. RASTREABILIDADE DAS FONTES
+Fonte direta: seção 5.2 e Quadros 10–15 (P1); seção 5.3 e Quadros 17–22 (P2); seção 5.4 e Quadros 24–30 (P3); convenções das seções 5.1 e 5.6. Textos e resultados exatos das atividades constam de rastreabilidade.csv; o resultado não é necessariamente um arquivo separado.
+SBSeg: https://doc-artefatos.github.io/sbseg2026/
+Submissão: https://doc-artefatos.github.io/sbseg2026/subinstrucoes.html
+Revisão: https://doc-artefatos.github.io/sbseg2026/revinstrucoes.html
+Trilha Principal: https://www.sbseg2026.uff.br/chamadas/trilha-principal/
+Salão de Ferramentas: https://www.sbseg2026.uff.br/chamadas/sf/
+ICSE: https://conf.researchr.org/track/icse-2026/icse-2026-artifact-evaluation
+USENIX: https://secartifacts.github.io/usenixsec2026/instructions
+Selos: https://secartifacts.github.io/usenixsec2026/badges
+Guia: https://secartifacts.github.io/usenixsec2026/guide
+Ciência Aberta: https://secartifacts.github.io/usenixsec2026/ethics-open-science
+Available: https://secartifacts.github.io/usenixsec2026/available-instructions
+
+O Word de referência não foi alterado nem recebeu os diagramas.

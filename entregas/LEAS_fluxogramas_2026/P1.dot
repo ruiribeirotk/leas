@@ -1,0 +1,127 @@
+digraph P1 {
+graph [rankdir=TB, compound=true];
+node [fontname="Arial", shape=box];
+subgraph "cluster_P1.1" {
+label="P1.1 Elegibilidade, preparação e submissão";
+subgraph "cluster_P1.1_0" {
+label="Autores";
+"P1.1_E1" [label="E1\nInício: artigo aceito ou ferramenta selecionada",shape=box];
+"P1.1_P1-A01" [label="P1-A01\nIdentificar a trilha e as condições de participação.",shape=box];
+"P1.1_P1-D01" [label="P1-D01\nO trabalho pertence ao Salão de Ferramentas?",shape=diamond];
+"P1.1_P1-D02" [label="P1-D02\nOs autores desejam participar?",shape=diamond];
+"P1.1_E2" [label="E2\nFim: não participação facultativa",shape=box];
+"P1.1_P1-A02" [label="P1-A02\nOrganizar e disponibilizar o artefato para avaliação.",shape=box];
+"P1.1_P1-A03" [label="P1-A03\nIdentificar os selos pretendidos.",shape=box];
+"P1.1_P1-A04" [label="P1-A04\nElaborar o README obrigatório.",shape=box];
+"P1.1_P1-D03" [label="P1-D03\nExistem recursos específicos ou restrições?",shape=diamond];
+"P1.1_P1-A05" [label="P1-A05\nElaborar apêndice, se necessário.",shape=box];
+"P1.1_P1-A06" [label="P1-A06\nRegistrar o artefato no HotCRP.",shape=box];
+}
+subgraph "cluster_P1.1_1" {
+label="Coordenação";
+"P1.1_P1-A07" [label="P1-A07\nDisponibilizar as submissões aos revisores designados.",shape=box];
+}
+subgraph "cluster_P1.1_2" {
+label="Avaliadores";
+"P1.1_C1" [label="C1\nContinua em P1.2 — primeira rodada",shape=box];
+}
+"P1.1_E1" -> "P1.1_P1-A01" [label=""];
+"P1.1_P1-A01" -> "P1.1_P1-D01" [label=""];
+"P1.1_P1-D01" -> "P1.1_P1-A02" [label="Sim: obrigatória"];
+"P1.1_P1-D01" -> "P1.1_P1-D02" [label="Não: Trilha Principal"];
+"P1.1_P1-D02" -> "P1.1_E2" [label="Não"];
+"P1.1_P1-D02" -> "P1.1_P1-A02" [label="Sim"];
+"P1.1_P1-A02" -> "P1.1_P1-A03" [label=""];
+"P1.1_P1-A03" -> "P1.1_P1-A04" [label=""];
+"P1.1_P1-A04" -> "P1.1_P1-D03" [label=""];
+"P1.1_P1-D03" -> "P1.1_P1-A05" [label="Sim"];
+"P1.1_P1-D03" -> "P1.1_P1-A06" [label="Não"];
+"P1.1_P1-A05" -> "P1.1_P1-A06" [label=""];
+"P1.1_P1-A06" -> "P1.1_P1-A07" [label=""];
+"P1.1_P1-A07" -> "P1.1_C1" [label=""];
+}
+subgraph "cluster_P1.2" {
+label="P1.2 Primeira rodada (r1): critérios e esclarecimentos";
+subgraph "cluster_P1.2_0" {
+label="Autores";
+"P1.2_P1-A15" [label="P1-A15\nResponder às solicitações dos revisores.",shape=box];
+"P1.2_C3" [label="C3\nContinua em P1.3 — rebuttal",shape=box];
+}
+subgraph "cluster_P1.2_1" {
+label="Coordenação";
+}
+subgraph "cluster_P1.2_2" {
+label="Avaliadores";
+"P1.2_C2" [label="C2\nEntrada de P1.1",shape=box];
+"P1.2_P1-A08" [label="P1-A08\nExaminar artigo e documentação.",shape=box];
+"P1.2_P1-A09" [label="P1-A09\nPreparar o ambiente necessário.",shape=box];
+"P1.2_P1-D04" [label="P1-D04\nO selo está entre os solicitados?",shape=diamond];
+"P1.2_P1-A10" [label="P1-A10\nVerificar critérios do SeloD, quando solicitado.",shape=box];
+"P1.2_P1-A11" [label="P1-A11\nVerificar critérios do SeloF, quando solicitado.",shape=box];
+"P1.2_P1-A12" [label="P1-A12\nVerificar critérios do SeloS, quando solicitado.",shape=box];
+"P1.2_P1-A13" [label="P1-A13\nVerificar critérios do SeloR, quando solicitado.",shape=box];
+"P1.2_X1" [label="X1\nAvançar ao próximo candidato D/F/S/R [I1]",shape=box];
+"P1.2_P1-D05" [label="P1-D05\nExistem dúvidas durante a primeira rodada?",shape=diamond];
+"P1.2_P1-A14" [label="P1-A14\nSolicitar esclarecimentos, quando necessário.",shape=box];
+"P1.2_P1-A16" [label="P1-A16\nElaborar e submeter o parecer inicial.",shape=box];
+}
+"P1.2_C2" -> "P1.2_P1-A08" [label=""];
+"P1.2_P1-A08" -> "P1.2_P1-A09" [label=""];
+"P1.2_P1-A09" -> "P1.2_P1-D04" [label=""];
+"P1.2_P1-D04" -> "P1.2_P1-A10" [label="Sim: candidato D"];
+"P1.2_P1-D04" -> "P1.2_P1-A11" [label="Sim: candidato F"];
+"P1.2_P1-D04" -> "P1.2_P1-A12" [label="Sim: candidato S"];
+"P1.2_P1-D04" -> "P1.2_P1-A13" [label="Sim: candidato R"];
+"P1.2_P1-D04" -> "P1.2_X1" [label="Não: pular candidato"];
+"P1.2_P1-A10" -> "P1.2_X1" [label=""];
+"P1.2_P1-A11" -> "P1.2_X1" [label=""];
+"P1.2_P1-A12" -> "P1.2_X1" [label=""];
+"P1.2_P1-A13" -> "P1.2_X1" [label=""];
+"P1.2_X1" -> "P1.2_P1-D04" [label="Há candidatos a percorrer [I1]"];
+"P1.2_X1" -> "P1.2_P1-D05" [label="D/F/S/R percorridos [I1]"];
+"P1.2_P1-D05" -> "P1.2_P1-A14" [label="Sim"];
+"P1.2_P1-A14" -> "P1.2_P1-A15" [label=""];
+"P1.2_P1-A15" -> "P1.2_P1-D05" [label="Reexaminar esclarecimentos [I2]"];
+"P1.2_P1-D05" -> "P1.2_P1-A16" [label="Não / fechar r1 [I2]"];
+"P1.2_P1-A16" -> "P1.2_C3" [label=""];
+}
+subgraph "cluster_P1.3" {
+label="P1.3 Rebuttal formal e segunda rodada (r2-decision)";
+subgraph "cluster_P1.3_0" {
+label="Autores";
+"P1.3_C4" [label="C4\nEntrada de P1.2 — parecer inicial",shape=box];
+"P1.3_P1-A17" [label="P1-A17\nExaminar os pareceres recebidos.",shape=box];
+"P1.3_P1-A18" [label="P1-A18\nEsclarecer dúvidas e solucionar problemas, quando possível.",shape=box];
+"P1.3_P1-A19" [label="P1-A19\nSubmeter a carta de rebuttal.",shape=box];
+}
+subgraph "cluster_P1.3_1" {
+label="Coordenação";
+"P1.3_P1-A23" [label="P1-A23\nConsolidar e comunicar os resultados.",shape=box];
+"P1.3_E3" [label="E3\nFim: pareceres e resultado por selo; concessão total, parcial ou nenhuma",shape=box];
+}
+subgraph "cluster_P1.3_2" {
+label="Avaliadores";
+"P1.3_P1-A20" [label="P1-A20\nAnalisar pareceres iniciais e rebuttal.",shape=box];
+"P1.3_P1-A21" [label="P1-A21\nVerificar o atendimento final aos critérios.",shape=box];
+"P1.3_P1-D06" [label="P1-D06\nOs requisitos do selo foram atendidos ao final da revisão?",shape=diamond];
+"P1.3_X2" [label="X2\nPropor atribuição do selo atual",shape=box];
+"P1.3_X3" [label="X3\nPropor não atribuição do selo atual",shape=box];
+"P1.3_P1-A22" [label="P1-A22\nRegistrar decisões sobre atribuição dos selos.",shape=box];
+"P1.3_P1-D07" [label="P1-D07\nExistem outros selos solicitados?",shape=diamond];
+}
+"P1.3_C4" -> "P1.3_P1-A17" [label=""];
+"P1.3_P1-A17" -> "P1.3_P1-A18" [label=""];
+"P1.3_P1-A18" -> "P1.3_P1-A19" [label=""];
+"P1.3_P1-A19" -> "P1.3_P1-A20" [label=""];
+"P1.3_P1-A20" -> "P1.3_P1-A21" [label=""];
+"P1.3_P1-A21" -> "P1.3_P1-D06" [label=""];
+"P1.3_P1-D06" -> "P1.3_X2" [label="Sim"];
+"P1.3_P1-D06" -> "P1.3_X3" [label="Não"];
+"P1.3_X2" -> "P1.3_P1-A22" [label=""];
+"P1.3_X3" -> "P1.3_P1-A22" [label=""];
+"P1.3_P1-A22" -> "P1.3_P1-D07" [label=""];
+"P1.3_P1-D07" -> "P1.3_P1-A21" [label="Sim: próximo selo solicitado"];
+"P1.3_P1-D07" -> "P1.3_P1-A23" [label="Não"];
+"P1.3_P1-A23" -> "P1.3_E3" [label=""];
+}
+}

@@ -1,0 +1,476 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="P2.1" name="P2.1 Participação e modalidades de candidatura">
+    <mxGraphModel dx="2800" dy="1600" grid="1" gridSize="10" page="0" pageWidth="2800" pageHeight="2650">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="ICSE 2026 — P2.1 — Participação e modalidades de candidatura" style="text;html=0;fontSize=28;align=center;" vertex="1" parent="1">
+          <mxGeometry x="55" y="30" width="2600" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0" value="Autores" style="swimlane;horizontal=1;startSize=50;fillColor=#f2f8ff;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="55" y="180" width="450" height="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" value="Coordenação" style="swimlane;horizontal=1;startSize=50;fillColor=#f2faf6;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="505" y="180" width="450" height="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" value="Avaliadores" style="swimlane;horizontal=1;startSize=50;fillColor=#f8f5fc;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="955" y="180" width="450" height="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="E1" value="Início: trabalho científico potencialmente elegível" style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;rounded=1;arcSize=45;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="68" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-D01" value="P2-D01&#10;Os autores desejam participar?" style="shape=rhombus;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#fff1cf;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="E2" value="Fim: sem participação" style="shape=parallelogram;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A01" value="P2-A01&#10;Identificar a modalidade de candidatura." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-D02" value="P2-D02&#10;O trabalho foi aceito em trilha elegível do ICSE 2026?" style="shape=rhombus;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#fff1cf;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="1068" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="C1" value="Sim: continua em P2.2 — avaliação regular" style="shape=process;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="1318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-D03" value="P2-D03&#10;O trabalho anterior é elegível para validação de resultados?" style="shape=rhombus;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#fff1cf;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="1568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="E3" value="Fim: trabalho não elegível" style="shape=parallelogram;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="1818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="C2" value="Sim: continua em P2.4 — validação de resultados" style="shape=process;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="2068" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="E1" target="P2-D01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D01" target="E2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D01" target="P2-A01">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1457" y="558" />
+              <mxPoint x="1457" y="1058" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A01" target="P2-D02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D02" target="C1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D02" target="P2-D03">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1493" y="1308" />
+              <mxPoint x="1493" y="1808" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D03" target="E3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D03" target="C2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1517" y="1808" />
+              <mxPoint x="1517" y="2308" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="P2.2" name="P2.2 Preparação e submissão regular">
+    <mxGraphModel dx="2800" dy="1600" grid="1" gridSize="10" page="0" pageWidth="2800" pageHeight="4150">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="ICSE 2026 — P2.2 — Preparação e submissão regular" style="text;html=0;fontSize=28;align=center;" vertex="1" parent="1">
+          <mxGeometry x="55" y="30" width="2600" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0" value="Autores" style="swimlane;horizontal=1;startSize=50;fillColor=#f2f8ff;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="55" y="180" width="450" height="3900" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" value="Coordenação" style="swimlane;horizontal=1;startSize=50;fillColor=#f2faf6;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="505" y="180" width="450" height="3900" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" value="Avaliadores" style="swimlane;horizontal=1;startSize=50;fillColor=#f8f5fc;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="955" y="180" width="450" height="3900" as="geometry" />
+        </mxCell>
+        <mxCell id="C3" value="Entrada de P2.1 — artigo recém-aceito elegível" style="shape=process;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="68" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A02" value="P2-A02&#10;Selecionar os selos pretendidos." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-D04" value="P2-D04&#10;O artefato é executável?" style="shape=rhombus;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#fff1cf;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-D05" value="P2-D05&#10;O artefato exige software ou ferramentas não triviais?" style="shape=rhombus;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#fff1cf;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="X1" value="Preparar container ou máquina virtual [I3]" style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="1068" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="X2" value="Preparar empacotamento executável apropriado [I3]" style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="1318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="X3" value="Preparar dados e documentos não executáveis [I3]" style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="1568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A03" value="P2-A03&#10;Preparar o artefato executável ou não executável." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="1818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A04" value="P2-A04&#10;Disponibilizar o artefato em repositório arquivístico." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="2068" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A05" value="P2-A05&#10;Elaborar documentação e licença." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="2318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A06" value="P2-A06&#10;Elaborar o resumo da candidatura." style="shape=document;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="2568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A07" value="P2-A07&#10;Registrar a candidatura no HotCRP." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="2818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A08" value="P2-A08&#10;Completar a submissão no prazo estabelecido." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="3068" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A09" value="P2-A09&#10;Encaminhar a candidatura aos avaliadores." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane1">
+          <mxGeometry x="35" y="3318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="C4" value="Continua em P2.3 — revisão iterativa" style="shape=process;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="3568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="C3" target="P2-A02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A02" target="P2-D04">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D04" target="P2-D05">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D04" target="X3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1469" y="808" />
+              <mxPoint x="1469" y="1808" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D05" target="X1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D05" target="X2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1493" y="1058" />
+              <mxPoint x="1493" y="1558" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="X1" target="P2-A03">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1505" y="1308" />
+              <mxPoint x="1505" y="2058" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="X2" target="P2-A03">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1517" y="1558" />
+              <mxPoint x="1517" y="2058" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="X3" target="P2-A03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A03" target="P2-A04">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A04" target="P2-A05">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A05" target="P2-A06">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A06" target="P2-A07">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A07" target="P2-A08">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A08" target="P2-A09">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A09" target="C4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="P2.3" name="P2.3 Revisão iterativa e decisão dos selos">
+    <mxGraphModel dx="2800" dy="1600" grid="1" gridSize="10" page="0" pageWidth="2800" pageHeight="5150">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="ICSE 2026 — P2.3 — Revisão iterativa e decisão dos selos" style="text;html=0;fontSize=28;align=center;" vertex="1" parent="1">
+          <mxGeometry x="55" y="30" width="2600" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0" value="Autores" style="swimlane;horizontal=1;startSize=50;fillColor=#f2f8ff;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="55" y="180" width="450" height="4900" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" value="Coordenação" style="swimlane;horizontal=1;startSize=50;fillColor=#f2faf6;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="505" y="180" width="450" height="4900" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" value="Avaliadores" style="swimlane;horizontal=1;startSize=50;fillColor=#f8f5fc;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="955" y="180" width="450" height="4900" as="geometry" />
+        </mxCell>
+        <mxCell id="C5" value="Entrada de P2.2 — Available e/ou Reusable" style="shape=process;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="68" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A10" value="P2-A10&#10;Examinar artigo e documentação." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-I01" value="P2-I01&#10;Available solicitado? [I4]" style="shape=rhombus;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#fff1cf;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A11" value="P2-A11&#10;Verificar critérios de disponibilidade, quando solicitado." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-I02" value="P2-I02&#10;Reusable solicitado? [I4]" style="shape=rhombus;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#fff1cf;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="1068" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A12" value="P2-A12&#10;Verificar funcionalidade, quando aplicável." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="1318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A13" value="P2-A13&#10;Verificar qualidade da documentação e da estrutura." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="1568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-D06" value="P2-D06&#10;Existem problemas que demandam intervenção dos autores?" style="shape=rhombus;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#fff1cf;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="1818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A14" value="P2-A14&#10;Solicitar esclarecimentos ou modificações." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="2068" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A15" value="P2-A15&#10;Responder e realizar modificações solicitadas." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="2318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-D07" value="P2-D07&#10;Os ajustes foram disponibilizados dentro do período de revisão?" style="shape=rhombus;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#fff1cf;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="2568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A16" value="P2-A16&#10;Reavaliar os elementos alterados." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="2818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A17" value="P2-A17&#10;Determinar atendimento aos critérios aplicáveis." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="3068" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-D08" value="P2-D08&#10;Os critérios do selo pretendido foram atendidos?" style="shape=rhombus;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#fff1cf;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="3318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="X4" value="Registrar atendimento do selo atual" style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="3568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="X5" value="Registrar não atendimento do selo atual" style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="3818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A18" value="P2-A18&#10;Consolidar o resultado da avaliação." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="4068" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A19" value="P2-A19&#10;Notificar os autores." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane1">
+          <mxGeometry x="35" y="4318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="E4" value="Fim: notificação e resultado de Available / Reusable" style="shape=parallelogram;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane1">
+          <mxGeometry x="35" y="4568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="C5" target="P2-A10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="Sim e janela aberta [I5]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D06" target="P2-A14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="Não / janela encerrada [I5]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D06" target="P2-A17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1457" y="2058" />
+              <mxPoint x="1457" y="3308" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" value="Somente alterações solicitadas" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A14" target="P2-A15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A15" target="P2-D07">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D07" target="P2-A16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="Não: evidências disponíveis" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D07" target="P2-A17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1505" y="2808" />
+              <mxPoint x="1505" y="3308" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A16" target="P2-D06">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1517" y="3058" />
+              <mxPoint x="1517" y="2058" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge8" value="Para cada selo solicitado [I6]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A17" target="P2-D08">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D08" target="X4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-D08" target="X5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1553" y="3558" />
+              <mxPoint x="1553" y="4058" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="X4" target="P2-A18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1565" y="3808" />
+              <mxPoint x="1565" y="4308" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="X5" target="P2-A18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge13" value="Outro selo solicitado [I6]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A18" target="P2-A17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1589" y="4308" />
+              <mxPoint x="1589" y="3308" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge14" value="Todos julgados [I6]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A18" target="P2-A19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A19" target="E4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A10" target="P2-I01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge17" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-I01" target="P2-A11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge18" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-I01" target="P2-I02">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1649" y="808" />
+              <mxPoint x="1649" y="1308" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A11" target="P2-I02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge20" value="Sim: exercer conforme natureza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-I02" target="P2-A12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge21" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-I02" target="P2-D06">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1685" y="1308" />
+              <mxPoint x="1685" y="2058" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge22" value="Executável: executar; não executável: inspecionar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A12" target="P2-A13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A13" target="P2-D06">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="P2.4" name="P2.4 Subprocesso de validação de resultados anteriores">
+    <mxGraphModel dx="2800" dy="1600" grid="1" gridSize="10" page="0" pageWidth="2800" pageHeight="2400">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="ICSE 2026 — P2.4 — Subprocesso de validação de resultados anteriores" style="text;html=0;fontSize=28;align=center;" vertex="1" parent="1">
+          <mxGeometry x="55" y="30" width="2600" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0" value="Autores" style="swimlane;horizontal=1;startSize=50;fillColor=#f2f8ff;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="55" y="180" width="450" height="2150" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" value="Coordenação" style="swimlane;horizontal=1;startSize=50;fillColor=#f2faf6;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="505" y="180" width="450" height="2150" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" value="Avaliadores" style="swimlane;horizontal=1;startSize=50;fillColor=#f8f5fc;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="955" y="180" width="450" height="2150" as="geometry" />
+        </mxCell>
+        <mxCell id="C6" value="Entrada de P2.1 — trabalho anterior elegível" style="shape=process;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="68" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A20" value="P2-A20&#10;Identificar trabalho anterior elegível." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A21" value="P2-A21&#10;Identificar publicação independente de reprodução ou replicação." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A22" value="P2-A22&#10;Elaborar e submeter a justificativa da candidatura." style="shape=document;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane0">
+          <mxGeometry x="35" y="818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A23" value="P2-A23&#10;Examinar as evidências da candidatura." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="1068" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="X6" value="Julgar Reproduced e/ou Replicated com a publicação independente; procedimento interno abstrato [L2]" style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane2">
+          <mxGeometry x="35" y="1318" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-A24" value="P2-A24&#10;Consolidar e comunicar o resultado." style="shape=rectangle;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane1">
+          <mxGeometry x="35" y="1568" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="E5" value="Fim: reconhecimento concedido ou não concedido" style="shape=parallelogram;whiteSpace=wrap;html=0;fontSize=19;strokeColor=#426b95;fillColor=#e6f0fa;" vertex="1" parent="lane1">
+          <mxGeometry x="35" y="1818" width="380" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="C6" target="P2-A20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A20" target="P2-A21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A21" target="P2-A22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A22" target="P2-A23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A23" target="X6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="X6" target="P2-A24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;fontSize=17;labelBackgroundColor=#ffffff;strokeColor=#52708d;" edge="1" parent="1" source="P2-A24" target="E5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

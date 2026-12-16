@@ -1,0 +1,217 @@
+digraph P3 {
+graph [rankdir=TB, compound=true];
+node [fontname="Arial", shape=box];
+subgraph "cluster_P3.1" {
+label="P3.1 Ciência Aberta e condições de aplicabilidade";
+subgraph "cluster_P3.1_0" {
+label="Autores";
+"P3.1_E1" [label="E1\nInício: submissão científica do artigo",shape=box];
+"P3.1_P3-A01" [label="P3-A01\nElaborar a declaração de Ciência Aberta do artigo.",shape=box];
+"P3.1_P3-D01" [label="P3-D01\nExistem restrições ao compartilhamento?",shape=diamond];
+"P3.1_P3-A02" [label="P3-A02\nApresentar justificativas para eventuais restrições.",shape=box];
+"P3.1_X2" [label="X2\nCompromissos definidos; exceções parciais não dispensam demais artefatos",shape=box];
+"P3.1_C1" [label="C1\nApós aceite: continua em P3.2 — Phase-1",shape=box];
+}
+subgraph "cluster_P3.1_1" {
+label="Coordenação";
+"P3.1_P3-D03" [label="P3-D03\nO trabalho está sujeito à avaliação de disponibilidade?",shape=diamond];
+"P3.1_E3" [label="E3\nFim do fluxo obrigatório: não aplicável; Phase-2 neste caso não detalhada [L4]",shape=box];
+}
+subgraph "cluster_P3.1_2" {
+label="Avaliadores / AEC";
+}
+subgraph "cluster_P3.1_3" {
+label="Revisores científicos";
+"P3.1_P3-A03" [label="P3-A03\nExaminar as justificativas apresentadas.",shape=box];
+"P3.1_P3-D02" [label="P3-D02\nA justificativa foi considerada suficiente?",shape=diamond];
+"P3.1_X1" [label="X1\nExigir disponibilização ou rejeitar artigo [L3]",shape=diamond];
+"P3.1_E2" [label="E2\nFim: artigo rejeitado na revisão científica",shape=box];
+}
+"P3.1_E1" -> "P3.1_P3-A01" [label=""];
+"P3.1_P3-A01" -> "P3.1_P3-D01" [label=""];
+"P3.1_P3-D01" -> "P3.1_P3-A02" [label="Sim"];
+"P3.1_P3-D01" -> "P3.1_X2" [label="Não"];
+"P3.1_P3-A02" -> "P3.1_P3-A03" [label=""];
+"P3.1_P3-A03" -> "P3.1_P3-D02" [label=""];
+"P3.1_P3-D02" -> "P3.1_X2" [label="Sim: exceções admitidas"];
+"P3.1_P3-D02" -> "P3.1_X1" [label="Não"];
+"P3.1_X1" -> "P3.1_E2" [label="Artigo rejeitado"];
+"P3.1_X2" -> "P3.1_P3-D03" [label="Após definição das condições [I7]"];
+"P3.1_P3-D03" -> "P3.1_E3" [label="Não"];
+"P3.1_P3-D03" -> "P3.1_C1" [label="Sim"];
+"P3.1_X1" -> "P3.1_P3-A01" [label="Exigência atendida: revisar declaração [I10]"];
+}
+subgraph "cluster_P3.2" {
+label="P3.2 Phase-1: disponibilidade obrigatória, quando aplicável";
+subgraph "cluster_P3.2_0" {
+label="Autores";
+"P3.2_C2" [label="C2\nEntrada de P3.1 — artigo aceito sujeito à política",shape=box];
+"P3.2_P3-A04" [label="P3-A04\nArquivar os artefatos comprometidos na declaração.",shape=box];
+"P3.2_P3-A05" [label="P3-A05\nRegistrar a submissão e o link permanente no HotCRP.",shape=box];
+"P3.2_P3-A10" [label="P3-A10\nIncluir selo e link permanente no artigo final.",shape=box];
+"P3.2_P3-D05" [label="P3-D05\nOs autores desejam participar da Phase-2?",shape=diamond];
+"P3.2_E5" [label="E5\nFim: Available; sem avaliação técnica adicional",shape=box];
+}
+subgraph "cluster_P3.2_1" {
+label="Coordenação";
+"P3.2_E4" [label="E4\nFim: aceite revogado por descumprimento ou atraso",shape=box];
+"P3.2_C3" [label="C3\nSim: continua em P3.3 — Phase-2",shape=box];
+}
+subgraph "cluster_P3.2_2" {
+label="Avaliadores / AEC";
+"P3.2_P3-A06" [label="P3-A06\nExaminar compromissos assumidos no artigo.",shape=box];
+"P3.2_P3-A07" [label="P3-A07\nVerificar disponibilidade pública e permanente.",shape=box];
+"P3.2_P3-A08" [label="P3-A08\nDeterminar conformidade com a política.",shape=box];
+"P3.2_P3-D04" [label="P3-D04\nOs requisitos de disponibilidade foram atendidos no prazo?",shape=diamond];
+"P3.2_P3-A09" [label="P3-A09\nAtribuir Artifacts Available, quando aprovado.",shape=box];
+}
+subgraph "cluster_P3.2_3" {
+label="Revisores científicos";
+}
+"P3.2_C2" -> "P3.2_P3-A04" [label=""];
+"P3.2_P3-A04" -> "P3.2_P3-A05" [label=""];
+"P3.2_P3-A05" -> "P3.2_P3-A06" [label=""];
+"P3.2_P3-A06" -> "P3.2_P3-A07" [label=""];
+"P3.2_P3-A07" -> "P3.2_P3-A08" [label=""];
+"P3.2_P3-A08" -> "P3.2_P3-D04" [label=""];
+"P3.2_P3-D04" -> "P3.2_E4" [label="Não"];
+"P3.2_P3-D04" -> "P3.2_P3-A09" [label="Sim"];
+"P3.2_P3-A09" -> "P3.2_P3-A10" [label=""];
+"P3.2_P3-A10" -> "P3.2_P3-D05" [label="Camera-ready do artigo"];
+"P3.2_P3-D05" -> "P3.2_E5" [label="Não"];
+"P3.2_P3-D05" -> "P3.2_C3" [label="Sim"];
+}
+subgraph "cluster_P3.3" {
+label="P3.3 Phase-2: preparação, distribuição e kick the tires";
+subgraph "cluster_P3.3_0" {
+label="Autores";
+"P3.3_P3-A12" [label="P3-A12\nSelecionar os selos adicionais pretendidos.",shape=box];
+"P3.3_P3-A13" [label="P3-A13\nPreparar ou atualizar o pacote do artefato.",shape=box];
+"P3.3_P3-A14" [label="P3-A14\nElaborar o apêndice de avaliação.",shape=box];
+"P3.3_P3-A15" [label="P3-A15\nAtualizar a submissão existente.",shape=box];
+"P3.3_P3-A21" [label="P3-A21\nSolucionar problemas preliminares, quando possível.",shape=box];
+}
+subgraph "cluster_P3.3_1" {
+label="Coordenação";
+"P3.3_C4" [label="C4\nEntrada de P3.2 — participação facultativa",shape=box];
+"P3.3_P3-A11" [label="P3-A11\nReabrir as submissões para a segunda fase.",shape=box];
+"P3.3_P3-A17" [label="P3-A17\nAtribuir artefatos aos avaliadores (assignment).",shape=box];
+}
+subgraph "cluster_P3.3_2" {
+label="Avaliadores / AEC";
+"P3.3_P3-A16" [label="P3-A16\nIndicar preferências e conflitos de interesse (bidding).",shape=box];
+"P3.3_P3-A18" [label="P3-A18\nExaminar documentação, dependências e acesso.",shape=box];
+"P3.3_P3-A19" [label="P3-A19\nVerificar viabilidade da avaliação (kick the tires).",shape=box];
+"P3.3_P3-D06" [label="P3-D06\nExistem impedimentos na verificação preliminar?",shape=diamond];
+"P3.3_P3-A20" [label="P3-A20\nComunicar problemas preliminares.",shape=box];
+"P3.3_C5" [label="C5\nContinua em P3.4 — avaliação com evidências disponíveis [I8]",shape=box];
+}
+subgraph "cluster_P3.3_3" {
+label="Revisores científicos";
+}
+"P3.3_C4" -> "P3.3_P3-A11" [label="Após camera-ready do artigo"];
+"P3.3_P3-A11" -> "P3.3_P3-A12" [label=""];
+"P3.3_P3-A12" -> "P3.3_P3-A13" [label=""];
+"P3.3_P3-A13" -> "P3.3_P3-A14" [label=""];
+"P3.3_P3-A14" -> "P3.3_P3-A15" [label=""];
+"P3.3_P3-A15" -> "P3.3_P3-A16" [label=""];
+"P3.3_P3-A16" -> "P3.3_P3-A17" [label=""];
+"P3.3_P3-A17" -> "P3.3_P3-A18" [label=""];
+"P3.3_P3-A18" -> "P3.3_P3-A19" [label=""];
+"P3.3_P3-A19" -> "P3.3_P3-D06" [label=""];
+"P3.3_P3-D06" -> "P3.3_P3-A20" [label="Sim"];
+"P3.3_P3-D06" -> "P3.3_C5" [label="Não"];
+"P3.3_P3-A20" -> "P3.3_P3-A21" [label=""];
+"P3.3_P3-A21" -> "P3.3_P3-A19" [label="Correção no prazo: verificar [I8]"];
+"P3.3_P3-A21" -> "P3.3_C5" [label="Sem correção viável no prazo [I8]"];
+}
+subgraph "cluster_P3.4" {
+label="P3.4 Phase-2: revisão cooperativa e pareceres";
+subgraph "cluster_P3.4_0" {
+label="Autores";
+"P3.4_P3-A25" [label="P3-A25\nAtualizar artefato e documentação.",shape=box];
+}
+subgraph "cluster_P3.4_1" {
+label="Coordenação";
+}
+subgraph "cluster_P3.4_2" {
+label="Avaliadores / AEC";
+"P3.4_C6" [label="C6\nEntrada de P3.3",shape=box];
+"P3.4_P3-I01" [label="P3-I01\nFunctional solicitado? [I4]",shape=diamond];
+"P3.4_P3-A22" [label="P3-A22\nAvaliar critérios de funcionalidade, quando solicitado.",shape=box];
+"P3.4_P3-I02" [label="P3-I02\nReproduced solicitado? [I4]",shape=diamond];
+"P3.4_P3-A23" [label="P3-A23\nAvaliar reprodução das principais reivindicações, quando solicitado.",shape=box];
+"P3.4_P3-D07" [label="P3-D07\nForam solicitados esclarecimentos ou melhorias?",shape=diamond];
+"P3.4_P3-A24" [label="P3-A24\nSolicitar esclarecimentos e melhorias.",shape=box];
+"P3.4_P3-D08" [label="P3-D08\nAs alterações foram realizadas dentro do prazo?",shape=diamond];
+"P3.4_P3-A26" [label="P3-A26\nReavaliar a versão atualizada.",shape=box];
+"P3.4_P3-D09" [label="P3-D09\nOs critérios do selo avaliado foram atendidos?",shape=diamond];
+"P3.4_X3" [label="X3\nPropor concessão do selo atual",shape=box];
+"P3.4_X4" [label="X4\nPropor não concessão do selo atual",shape=box];
+"P3.4_P3-A27" [label="P3-A27\nElaborar e submeter pareceres individuais.",shape=box];
+"P3.4_C7" [label="C7\nContinua em P3.5 — acordo e finalização",shape=box];
+}
+subgraph "cluster_P3.4_3" {
+label="Revisores científicos";
+}
+"P3.4_P3-D07" -> "P3.4_P3-A24" [label="Sim e janela aberta [I5]"];
+"P3.4_P3-D07" -> "P3.4_P3-D09" [label="Não / encerrar revisão [I5]"];
+"P3.4_P3-A24" -> "P3.4_P3-A25" [label=""];
+"P3.4_P3-A25" -> "P3.4_P3-D08" [label=""];
+"P3.4_P3-D08" -> "P3.4_P3-A26" [label="Sim"];
+"P3.4_P3-D08" -> "P3.4_P3-D09" [label="Não: versão mais recente disponível"];
+"P3.4_P3-A26" -> "P3.4_P3-D07" [label=""];
+"P3.4_P3-D09" -> "P3.4_X3" [label="Sim"];
+"P3.4_P3-D09" -> "P3.4_X4" [label="Não"];
+"P3.4_X3" -> "P3.4_P3-A27" [label=""];
+"P3.4_X4" -> "P3.4_P3-A27" [label=""];
+"P3.4_P3-A27" -> "P3.4_P3-D09" [label="Outro selo solicitado [I6]"];
+"P3.4_P3-A27" -> "P3.4_C7" [label="Todos julgados [I6]"];
+"P3.4_C6" -> "P3.4_P3-I01" [label=""];
+"P3.4_P3-I01" -> "P3.4_P3-A22" [label="Sim"];
+"P3.4_P3-I01" -> "P3.4_P3-I02" [label="Não"];
+"P3.4_P3-A22" -> "P3.4_P3-I02" [label=""];
+"P3.4_P3-I02" -> "P3.4_P3-A23" [label="Sim"];
+"P3.4_P3-I02" -> "P3.4_P3-D07" [label="Não"];
+"P3.4_P3-A23" -> "P3.4_P3-D07" [label=""];
+}
+subgraph "cluster_P3.5" {
+label="P3.5 Phase-2: acordo, notificação e materiais finais";
+subgraph "cluster_P3.5_0" {
+label="Autores";
+"P3.5_P3-A30" [label="P3-A30\nIncorporar recomendações finais, quando pertinente.",shape=box];
+"P3.5_P3-A31" [label="P3-A31\nArquivar a versão final do artefato.",shape=box];
+"P3.5_P3-A32" [label="P3-A32\nSubmeter apêndice final com os selos concedidos.",shape=box];
+}
+subgraph "cluster_P3.5_1" {
+label="Coordenação";
+"P3.5_P3-A29" [label="P3-A29\nNotificar autores e liberar pareceres.",shape=box];
+"P3.5_P3-D11" [label="P3-D11\nFoi concedido pelo menos um selo adicional?",shape=diamond];
+"P3.5_E6" [label="E6\nFim: sem selos adicionais; permanece resultado da Phase-1",shape=box];
+"P3.5_P3-A33" [label="P3-A33\nDisponibilizar referências e resultados finais.",shape=box];
+"P3.5_E7" [label="E7\nFim: selos adicionais, versão arquivada e apêndice final publicados",shape=box];
+}
+subgraph "cluster_P3.5_2" {
+label="Avaliadores / AEC";
+"P3.5_C8" [label="C8\nEntrada de P3.4 — pareceres individuais",shape=box];
+"P3.5_P3-D10" [label="P3-D10\nExistem divergências entre os avaliadores?",shape=diamond];
+"P3.5_P3-A28" [label="P3-A28\nDiscutir e acordar decisões sobre os selos.",shape=box];
+"P3.5_X5" [label="X5\nConsolidar propostas sem divergência [I9]",shape=box];
+}
+subgraph "cluster_P3.5_3" {
+label="Revisores científicos";
+}
+"P3.5_C8" -> "P3.5_P3-D10" [label=""];
+"P3.5_P3-D10" -> "P3.5_P3-A28" [label="Sim"];
+"P3.5_P3-D10" -> "P3.5_X5" [label="Não"];
+"P3.5_P3-A28" -> "P3.5_P3-A29" [label="Acordo; regra interna não presumida [L5]"];
+"P3.5_X5" -> "P3.5_P3-A29" [label=""];
+"P3.5_P3-A29" -> "P3.5_P3-D11" [label=""];
+"P3.5_P3-D11" -> "P3.5_E6" [label="Não"];
+"P3.5_P3-D11" -> "P3.5_P3-A30" [label="Sim"];
+"P3.5_P3-A30" -> "P3.5_P3-A31" [label=""];
+"P3.5_P3-A31" -> "P3.5_P3-A32" [label=""];
+"P3.5_P3-A32" -> "P3.5_P3-A33" [label=""];
+"P3.5_P3-A33" -> "P3.5_E7" [label=""];
+}
+}

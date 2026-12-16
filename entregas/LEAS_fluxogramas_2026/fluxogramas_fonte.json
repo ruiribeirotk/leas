@@ -1,0 +1,2259 @@
+[
+  {
+    "id": "P1",
+    "title": "SBSeg 2026",
+    "panels": [
+      {
+        "id": "P1.1",
+        "title": "Elegibilidade, preparação e submissão",
+        "nodes": [
+          {
+            "id": "E1",
+            "lane": 0,
+            "text": "Início: artigo aceito ou ferramenta selecionada",
+            "result": "",
+            "type": "event",
+            "inferred": false
+          },
+          {
+            "id": "P1-A01",
+            "lane": 0,
+            "text": "Identificar a trilha e as condições de participação.",
+            "result": "Elegibilidade determinada.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-D01",
+            "lane": 0,
+            "text": "O trabalho pertence ao Salão de Ferramentas?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P1-D02",
+            "lane": 0,
+            "text": "Os autores desejam participar?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "E2",
+            "lane": 0,
+            "text": "Fim: não participação facultativa",
+            "result": "",
+            "type": "event",
+            "inferred": false,
+            "output": true
+          },
+          {
+            "id": "P1-A02",
+            "lane": 0,
+            "text": "Organizar e disponibilizar o artefato para avaliação.",
+            "result": "Artefato acessível.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A03",
+            "lane": 0,
+            "text": "Identificar os selos pretendidos.",
+            "result": "Escopo definido.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A04",
+            "lane": 0,
+            "text": "Elaborar o README obrigatório.",
+            "result": "Documentação do artefato.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-D03",
+            "lane": 0,
+            "text": "Existem recursos específicos ou restrições?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P1-A05",
+            "lane": 0,
+            "text": "Elaborar apêndice, se necessário.",
+            "result": "Informações complementares.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A06",
+            "lane": 0,
+            "text": "Registrar o artefato no HotCRP.",
+            "result": "Submissão registrada.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A07",
+            "lane": 1,
+            "text": "Disponibilizar as submissões aos revisores designados.",
+            "result": "Tarefas atribuídas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "C1",
+            "lane": 2,
+            "text": "Continua em P1.2 — primeira rodada",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          }
+        ],
+        "edges": [
+          {
+            "from": "E1",
+            "to": "P1-A01",
+            "label": ""
+          },
+          {
+            "from": "P1-A01",
+            "to": "P1-D01",
+            "label": ""
+          },
+          {
+            "from": "P1-D01",
+            "to": "P1-A02",
+            "label": "Sim: obrigatória"
+          },
+          {
+            "from": "P1-D01",
+            "to": "P1-D02",
+            "label": "Não: Trilha Principal"
+          },
+          {
+            "from": "P1-D02",
+            "to": "E2",
+            "label": "Não"
+          },
+          {
+            "from": "P1-D02",
+            "to": "P1-A02",
+            "label": "Sim"
+          },
+          {
+            "from": "P1-A02",
+            "to": "P1-A03",
+            "label": ""
+          },
+          {
+            "from": "P1-A03",
+            "to": "P1-A04",
+            "label": ""
+          },
+          {
+            "from": "P1-A04",
+            "to": "P1-D03",
+            "label": ""
+          },
+          {
+            "from": "P1-D03",
+            "to": "P1-A05",
+            "label": "Sim"
+          },
+          {
+            "from": "P1-D03",
+            "to": "P1-A06",
+            "label": "Não"
+          },
+          {
+            "from": "P1-A05",
+            "to": "P1-A06",
+            "label": ""
+          },
+          {
+            "from": "P1-A06",
+            "to": "P1-A07",
+            "label": ""
+          },
+          {
+            "from": "P1-A07",
+            "to": "C1",
+            "label": ""
+          }
+        ]
+      },
+      {
+        "id": "P1.2",
+        "title": "Primeira rodada (r1): critérios e esclarecimentos",
+        "nodes": [
+          {
+            "id": "C2",
+            "lane": 2,
+            "text": "Entrada de P1.1",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          },
+          {
+            "id": "P1-A08",
+            "lane": 2,
+            "text": "Examinar artigo e documentação.",
+            "result": "Contexto compreendido.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A09",
+            "lane": 2,
+            "text": "Preparar o ambiente necessário.",
+            "result": "Ambiente compatível.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-D04",
+            "lane": 2,
+            "text": "O selo está entre os solicitados?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P1-A10",
+            "lane": 2,
+            "text": "Verificar critérios do SeloD, quando solicitado.",
+            "result": "Evidências de disponibilidade.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A11",
+            "lane": 2,
+            "text": "Verificar critérios do SeloF, quando solicitado.",
+            "result": "Evidências de funcionalidade.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A12",
+            "lane": 2,
+            "text": "Verificar critérios do SeloS, quando solicitado.",
+            "result": "Evidências de sustentabilidade.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A13",
+            "lane": 2,
+            "text": "Verificar critérios do SeloR, quando solicitado.",
+            "result": "Evidências de reprodução.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "X1",
+            "lane": 2,
+            "text": "Avançar ao próximo candidato D/F/S/R [I1]",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "P1-D05",
+            "lane": 2,
+            "text": "Existem dúvidas durante a primeira rodada?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P1-A14",
+            "lane": 2,
+            "text": "Solicitar esclarecimentos, quando necessário.",
+            "result": "Questões registradas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A15",
+            "lane": 0,
+            "text": "Responder às solicitações dos revisores.",
+            "result": "Informações complementares.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A16",
+            "lane": 2,
+            "text": "Elaborar e submeter o parecer inicial.",
+            "result": "Parecer da primeira rodada.",
+            "type": "activity",
+            "inferred": false,
+            "document": true
+          },
+          {
+            "id": "C3",
+            "lane": 0,
+            "text": "Continua em P1.3 — rebuttal",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          }
+        ],
+        "edges": [
+          {
+            "from": "C2",
+            "to": "P1-A08",
+            "label": ""
+          },
+          {
+            "from": "P1-A08",
+            "to": "P1-A09",
+            "label": ""
+          },
+          {
+            "from": "P1-A09",
+            "to": "P1-D04",
+            "label": ""
+          },
+          {
+            "from": "P1-D04",
+            "to": "P1-A10",
+            "label": "Sim: candidato D"
+          },
+          {
+            "from": "P1-D04",
+            "to": "P1-A11",
+            "label": "Sim: candidato F"
+          },
+          {
+            "from": "P1-D04",
+            "to": "P1-A12",
+            "label": "Sim: candidato S"
+          },
+          {
+            "from": "P1-D04",
+            "to": "P1-A13",
+            "label": "Sim: candidato R"
+          },
+          {
+            "from": "P1-D04",
+            "to": "X1",
+            "label": "Não: pular candidato"
+          },
+          {
+            "from": "P1-A10",
+            "to": "X1",
+            "label": ""
+          },
+          {
+            "from": "P1-A11",
+            "to": "X1",
+            "label": ""
+          },
+          {
+            "from": "P1-A12",
+            "to": "X1",
+            "label": ""
+          },
+          {
+            "from": "P1-A13",
+            "to": "X1",
+            "label": ""
+          },
+          {
+            "from": "X1",
+            "to": "P1-D04",
+            "label": "Há candidatos a percorrer [I1]"
+          },
+          {
+            "from": "X1",
+            "to": "P1-D05",
+            "label": "D/F/S/R percorridos [I1]"
+          },
+          {
+            "from": "P1-D05",
+            "to": "P1-A14",
+            "label": "Sim"
+          },
+          {
+            "from": "P1-A14",
+            "to": "P1-A15",
+            "label": ""
+          },
+          {
+            "from": "P1-A15",
+            "to": "P1-D05",
+            "label": "Reexaminar esclarecimentos [I2]"
+          },
+          {
+            "from": "P1-D05",
+            "to": "P1-A16",
+            "label": "Não / fechar r1 [I2]"
+          },
+          {
+            "from": "P1-A16",
+            "to": "C3",
+            "label": ""
+          }
+        ]
+      },
+      {
+        "id": "P1.3",
+        "title": "Rebuttal formal e segunda rodada (r2-decision)",
+        "nodes": [
+          {
+            "id": "C4",
+            "lane": 0,
+            "text": "Entrada de P1.2 — parecer inicial",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          },
+          {
+            "id": "P1-A17",
+            "lane": 0,
+            "text": "Examinar os pareceres recebidos.",
+            "result": "Questionamentos identificados.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A18",
+            "lane": 0,
+            "text": "Esclarecer dúvidas e solucionar problemas, quando possível.",
+            "result": "Respostas e soluções.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A19",
+            "lane": 0,
+            "text": "Submeter a carta de rebuttal.",
+            "result": "Resposta formal registrada.",
+            "type": "activity",
+            "inferred": false,
+            "document": true
+          },
+          {
+            "id": "P1-A20",
+            "lane": 2,
+            "text": "Analisar pareceres iniciais e rebuttal.",
+            "result": "Evidências reexaminadas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-A21",
+            "lane": 2,
+            "text": "Verificar o atendimento final aos critérios.",
+            "result": "Julgamento por selo.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-D06",
+            "lane": 2,
+            "text": "Os requisitos do selo foram atendidos ao final da revisão?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "X2",
+            "lane": 2,
+            "text": "Propor atribuição do selo atual",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "X3",
+            "lane": 2,
+            "text": "Propor não atribuição do selo atual",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "P1-A22",
+            "lane": 2,
+            "text": "Registrar decisões sobre atribuição dos selos.",
+            "result": "Decisões finais.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P1-D07",
+            "lane": 2,
+            "text": "Existem outros selos solicitados?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P1-A23",
+            "lane": 1,
+            "text": "Consolidar e comunicar os resultados.",
+            "result": "Resultado comunicado.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "E3",
+            "lane": 1,
+            "text": "Fim: pareceres e resultado por selo; concessão total, parcial ou nenhuma",
+            "result": "",
+            "type": "event",
+            "inferred": false,
+            "output": true
+          }
+        ],
+        "edges": [
+          {
+            "from": "C4",
+            "to": "P1-A17",
+            "label": ""
+          },
+          {
+            "from": "P1-A17",
+            "to": "P1-A18",
+            "label": ""
+          },
+          {
+            "from": "P1-A18",
+            "to": "P1-A19",
+            "label": ""
+          },
+          {
+            "from": "P1-A19",
+            "to": "P1-A20",
+            "label": ""
+          },
+          {
+            "from": "P1-A20",
+            "to": "P1-A21",
+            "label": ""
+          },
+          {
+            "from": "P1-A21",
+            "to": "P1-D06",
+            "label": ""
+          },
+          {
+            "from": "P1-D06",
+            "to": "X2",
+            "label": "Sim"
+          },
+          {
+            "from": "P1-D06",
+            "to": "X3",
+            "label": "Não"
+          },
+          {
+            "from": "X2",
+            "to": "P1-A22",
+            "label": ""
+          },
+          {
+            "from": "X3",
+            "to": "P1-A22",
+            "label": ""
+          },
+          {
+            "from": "P1-A22",
+            "to": "P1-D07",
+            "label": ""
+          },
+          {
+            "from": "P1-D07",
+            "to": "P1-A21",
+            "label": "Sim: próximo selo solicitado"
+          },
+          {
+            "from": "P1-D07",
+            "to": "P1-A23",
+            "label": "Não"
+          },
+          {
+            "from": "P1-A23",
+            "to": "E3",
+            "label": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P2",
+    "title": "ICSE 2026",
+    "panels": [
+      {
+        "id": "P2.1",
+        "title": "Participação e modalidades de candidatura",
+        "nodes": [
+          {
+            "id": "E1",
+            "lane": 0,
+            "text": "Início: trabalho científico potencialmente elegível",
+            "result": "",
+            "type": "event",
+            "inferred": false
+          },
+          {
+            "id": "P2-D01",
+            "lane": 0,
+            "text": "Os autores desejam participar?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "E2",
+            "lane": 0,
+            "text": "Fim: sem participação",
+            "result": "",
+            "type": "event",
+            "inferred": false,
+            "output": true
+          },
+          {
+            "id": "P2-A01",
+            "lane": 0,
+            "text": "Identificar a modalidade de candidatura.",
+            "result": "Modalidade definida.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-D02",
+            "lane": 0,
+            "text": "O trabalho foi aceito em trilha elegível do ICSE 2026?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "C1",
+            "lane": 0,
+            "text": "Sim: continua em P2.2 — avaliação regular",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          },
+          {
+            "id": "P2-D03",
+            "lane": 0,
+            "text": "O trabalho anterior é elegível para validação de resultados?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "E3",
+            "lane": 0,
+            "text": "Fim: trabalho não elegível",
+            "result": "",
+            "type": "event",
+            "inferred": false,
+            "output": true
+          },
+          {
+            "id": "C2",
+            "lane": 0,
+            "text": "Sim: continua em P2.4 — validação de resultados",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          }
+        ],
+        "edges": [
+          {
+            "from": "E1",
+            "to": "P2-D01",
+            "label": ""
+          },
+          {
+            "from": "P2-D01",
+            "to": "E2",
+            "label": "Não"
+          },
+          {
+            "from": "P2-D01",
+            "to": "P2-A01",
+            "label": "Sim"
+          },
+          {
+            "from": "P2-A01",
+            "to": "P2-D02",
+            "label": ""
+          },
+          {
+            "from": "P2-D02",
+            "to": "C1",
+            "label": "Sim"
+          },
+          {
+            "from": "P2-D02",
+            "to": "P2-D03",
+            "label": "Não"
+          },
+          {
+            "from": "P2-D03",
+            "to": "E3",
+            "label": "Não"
+          },
+          {
+            "from": "P2-D03",
+            "to": "C2",
+            "label": "Sim"
+          }
+        ]
+      },
+      {
+        "id": "P2.2",
+        "title": "Preparação e submissão regular",
+        "nodes": [
+          {
+            "id": "C3",
+            "lane": 0,
+            "text": "Entrada de P2.1 — artigo recém-aceito elegível",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          },
+          {
+            "id": "P2-A02",
+            "lane": 0,
+            "text": "Selecionar os selos pretendidos.",
+            "result": "Escopo de avaliação.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-D04",
+            "lane": 0,
+            "text": "O artefato é executável?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P2-D05",
+            "lane": 0,
+            "text": "O artefato exige software ou ferramentas não triviais?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "X1",
+            "lane": 0,
+            "text": "Preparar container ou máquina virtual [I3]",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "X2",
+            "lane": 0,
+            "text": "Preparar empacotamento executável apropriado [I3]",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "X3",
+            "lane": 0,
+            "text": "Preparar dados e documentos não executáveis [I3]",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "P2-A03",
+            "lane": 0,
+            "text": "Preparar o artefato executável ou não executável.",
+            "result": "Pacote preparado.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A04",
+            "lane": 0,
+            "text": "Disponibilizar o artefato em repositório arquivístico.",
+            "result": "Referência persistente.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A05",
+            "lane": 0,
+            "text": "Elaborar documentação e licença.",
+            "result": "Artefato documentado.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A06",
+            "lane": 0,
+            "text": "Elaborar o resumo da candidatura.",
+            "result": "Documento de submissão.",
+            "type": "activity",
+            "inferred": false,
+            "document": true
+          },
+          {
+            "id": "P2-A07",
+            "lane": 0,
+            "text": "Registrar a candidatura no HotCRP.",
+            "result": "Registro inicial.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A08",
+            "lane": 0,
+            "text": "Completar a submissão no prazo estabelecido.",
+            "result": "Artefato submetido.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A09",
+            "lane": 1,
+            "text": "Encaminhar a candidatura aos avaliadores.",
+            "result": "Revisão atribuída.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "C4",
+            "lane": 2,
+            "text": "Continua em P2.3 — revisão iterativa",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          }
+        ],
+        "edges": [
+          {
+            "from": "C3",
+            "to": "P2-A02",
+            "label": ""
+          },
+          {
+            "from": "P2-A02",
+            "to": "P2-D04",
+            "label": ""
+          },
+          {
+            "from": "P2-D04",
+            "to": "P2-D05",
+            "label": "Sim"
+          },
+          {
+            "from": "P2-D04",
+            "to": "X3",
+            "label": "Não"
+          },
+          {
+            "from": "P2-D05",
+            "to": "X1",
+            "label": "Sim"
+          },
+          {
+            "from": "P2-D05",
+            "to": "X2",
+            "label": "Não"
+          },
+          {
+            "from": "X1",
+            "to": "P2-A03",
+            "label": ""
+          },
+          {
+            "from": "X2",
+            "to": "P2-A03",
+            "label": ""
+          },
+          {
+            "from": "X3",
+            "to": "P2-A03",
+            "label": ""
+          },
+          {
+            "from": "P2-A03",
+            "to": "P2-A04",
+            "label": ""
+          },
+          {
+            "from": "P2-A04",
+            "to": "P2-A05",
+            "label": ""
+          },
+          {
+            "from": "P2-A05",
+            "to": "P2-A06",
+            "label": ""
+          },
+          {
+            "from": "P2-A06",
+            "to": "P2-A07",
+            "label": ""
+          },
+          {
+            "from": "P2-A07",
+            "to": "P2-A08",
+            "label": ""
+          },
+          {
+            "from": "P2-A08",
+            "to": "P2-A09",
+            "label": ""
+          },
+          {
+            "from": "P2-A09",
+            "to": "C4",
+            "label": ""
+          }
+        ]
+      },
+      {
+        "id": "P2.3",
+        "title": "Revisão iterativa e decisão dos selos",
+        "nodes": [
+          {
+            "id": "C5",
+            "lane": 2,
+            "text": "Entrada de P2.2 — Available e/ou Reusable",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          },
+          {
+            "id": "P2-A10",
+            "lane": 2,
+            "text": "Examinar artigo e documentação.",
+            "result": "Contexto compreendido.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-I01",
+            "lane": 2,
+            "text": "Available solicitado? [I4]",
+            "type": "gateway",
+            "result": "",
+            "inferred": true
+          },
+          {
+            "id": "P2-A11",
+            "lane": 2,
+            "text": "Verificar critérios de disponibilidade, quando solicitado.",
+            "result": "Evidências de preservação.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-I02",
+            "lane": 2,
+            "text": "Reusable solicitado? [I4]",
+            "type": "gateway",
+            "result": "",
+            "inferred": true
+          },
+          {
+            "id": "P2-A12",
+            "lane": 2,
+            "text": "Verificar funcionalidade, quando aplicável.",
+            "result": "Evidências de funcionamento.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A13",
+            "lane": 2,
+            "text": "Verificar qualidade da documentação e da estrutura.",
+            "result": "Evidências de reutilização.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-D06",
+            "lane": 2,
+            "text": "Existem problemas que demandam intervenção dos autores?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P2-A14",
+            "lane": 2,
+            "text": "Solicitar esclarecimentos ou modificações.",
+            "result": "Solicitações registradas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A15",
+            "lane": 0,
+            "text": "Responder e realizar modificações solicitadas.",
+            "result": "Artefato ou documentação atualizados.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-D07",
+            "lane": 2,
+            "text": "Os ajustes foram disponibilizados dentro do período de revisão?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P2-A16",
+            "lane": 2,
+            "text": "Reavaliar os elementos alterados.",
+            "result": "Evidências atualizadas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A17",
+            "lane": 2,
+            "text": "Determinar atendimento aos critérios aplicáveis.",
+            "result": "Julgamento técnico.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-D08",
+            "lane": 2,
+            "text": "Os critérios do selo pretendido foram atendidos?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "X4",
+            "lane": 2,
+            "text": "Registrar atendimento do selo atual",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "X5",
+            "lane": 2,
+            "text": "Registrar não atendimento do selo atual",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "P2-A18",
+            "lane": 2,
+            "text": "Consolidar o resultado da avaliação.",
+            "result": "Resultado por candidatura.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A19",
+            "lane": 1,
+            "text": "Notificar os autores.",
+            "result": "Resultado comunicado.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "E4",
+            "lane": 1,
+            "text": "Fim: notificação e resultado de Available / Reusable",
+            "result": "",
+            "type": "event",
+            "inferred": false,
+            "output": true
+          }
+        ],
+        "edges": [
+          {
+            "from": "C5",
+            "to": "P2-A10",
+            "label": ""
+          },
+          {
+            "from": "P2-D06",
+            "to": "P2-A14",
+            "label": "Sim e janela aberta [I5]"
+          },
+          {
+            "from": "P2-D06",
+            "to": "P2-A17",
+            "label": "Não / janela encerrada [I5]"
+          },
+          {
+            "from": "P2-A14",
+            "to": "P2-A15",
+            "label": "Somente alterações solicitadas"
+          },
+          {
+            "from": "P2-A15",
+            "to": "P2-D07",
+            "label": ""
+          },
+          {
+            "from": "P2-D07",
+            "to": "P2-A16",
+            "label": "Sim"
+          },
+          {
+            "from": "P2-D07",
+            "to": "P2-A17",
+            "label": "Não: evidências disponíveis"
+          },
+          {
+            "from": "P2-A16",
+            "to": "P2-D06",
+            "label": ""
+          },
+          {
+            "from": "P2-A17",
+            "to": "P2-D08",
+            "label": "Para cada selo solicitado [I6]"
+          },
+          {
+            "from": "P2-D08",
+            "to": "X4",
+            "label": "Sim"
+          },
+          {
+            "from": "P2-D08",
+            "to": "X5",
+            "label": "Não"
+          },
+          {
+            "from": "X4",
+            "to": "P2-A18",
+            "label": ""
+          },
+          {
+            "from": "X5",
+            "to": "P2-A18",
+            "label": ""
+          },
+          {
+            "from": "P2-A18",
+            "to": "P2-A17",
+            "label": "Outro selo solicitado [I6]"
+          },
+          {
+            "from": "P2-A18",
+            "to": "P2-A19",
+            "label": "Todos julgados [I6]"
+          },
+          {
+            "from": "P2-A19",
+            "to": "E4",
+            "label": ""
+          },
+          {
+            "from": "P2-A10",
+            "to": "P2-I01",
+            "label": ""
+          },
+          {
+            "from": "P2-I01",
+            "to": "P2-A11",
+            "label": "Sim"
+          },
+          {
+            "from": "P2-I01",
+            "to": "P2-I02",
+            "label": "Não"
+          },
+          {
+            "from": "P2-A11",
+            "to": "P2-I02",
+            "label": ""
+          },
+          {
+            "from": "P2-I02",
+            "to": "P2-A12",
+            "label": "Sim: exercer conforme natureza"
+          },
+          {
+            "from": "P2-I02",
+            "to": "P2-D06",
+            "label": "Não"
+          },
+          {
+            "from": "P2-A12",
+            "to": "P2-A13",
+            "label": "Executável: executar; não executável: inspecionar"
+          },
+          {
+            "from": "P2-A13",
+            "to": "P2-D06",
+            "label": ""
+          }
+        ]
+      },
+      {
+        "id": "P2.4",
+        "title": "Subprocesso de validação de resultados anteriores",
+        "nodes": [
+          {
+            "id": "C6",
+            "lane": 0,
+            "text": "Entrada de P2.1 — trabalho anterior elegível",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          },
+          {
+            "id": "P2-A20",
+            "lane": 0,
+            "text": "Identificar trabalho anterior elegível.",
+            "result": "Publicação de referência.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A21",
+            "lane": 0,
+            "text": "Identificar publicação independente de reprodução ou replicação.",
+            "result": "Evidência científica externa.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P2-A22",
+            "lane": 0,
+            "text": "Elaborar e submeter a justificativa da candidatura.",
+            "result": "Resumo fundamentado.",
+            "type": "activity",
+            "inferred": false,
+            "document": true
+          },
+          {
+            "id": "P2-A23",
+            "lane": 2,
+            "text": "Examinar as evidências da candidatura.",
+            "result": "Julgamento sobre validação.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "X6",
+            "lane": 2,
+            "text": "Julgar Reproduced e/ou Replicated com a publicação independente; procedimento interno abstrato [L2]",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "P2-A24",
+            "lane": 1,
+            "text": "Consolidar e comunicar o resultado.",
+            "result": "Decisão sobre reconhecimento.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "E5",
+            "lane": 1,
+            "text": "Fim: reconhecimento concedido ou não concedido",
+            "result": "",
+            "type": "event",
+            "inferred": false,
+            "output": true
+          }
+        ],
+        "edges": [
+          {
+            "from": "C6",
+            "to": "P2-A20",
+            "label": ""
+          },
+          {
+            "from": "P2-A20",
+            "to": "P2-A21",
+            "label": ""
+          },
+          {
+            "from": "P2-A21",
+            "to": "P2-A22",
+            "label": ""
+          },
+          {
+            "from": "P2-A22",
+            "to": "P2-A23",
+            "label": ""
+          },
+          {
+            "from": "P2-A23",
+            "to": "X6",
+            "label": ""
+          },
+          {
+            "from": "X6",
+            "to": "P2-A24",
+            "label": ""
+          },
+          {
+            "from": "P2-A24",
+            "to": "E5",
+            "label": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P3",
+    "title": "USENIX Security 2026",
+    "panels": [
+      {
+        "id": "P3.1",
+        "title": "Ciência Aberta e condições de aplicabilidade",
+        "nodes": [
+          {
+            "id": "E1",
+            "lane": 0,
+            "text": "Início: submissão científica do artigo",
+            "result": "",
+            "type": "event",
+            "inferred": false
+          },
+          {
+            "id": "P3-A01",
+            "lane": 0,
+            "text": "Elaborar a declaração de Ciência Aberta do artigo.",
+            "result": "Compromissos de disponibilização.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-D01",
+            "lane": 0,
+            "text": "Existem restrições ao compartilhamento?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P3-A02",
+            "lane": 0,
+            "text": "Apresentar justificativas para eventuais restrições.",
+            "result": "Exceções fundamentadas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A03",
+            "lane": 3,
+            "text": "Examinar as justificativas apresentadas.",
+            "result": "Condições de compartilhamento determinadas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-D02",
+            "lane": 3,
+            "text": "A justificativa foi considerada suficiente?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "X1",
+            "lane": 3,
+            "text": "Exigir disponibilização ou rejeitar artigo [L3]",
+            "result": "",
+            "type": "gateway",
+            "inferred": true
+          },
+          {
+            "id": "E2",
+            "lane": 3,
+            "text": "Fim: artigo rejeitado na revisão científica",
+            "result": "",
+            "type": "event",
+            "inferred": false
+          },
+          {
+            "id": "X2",
+            "lane": 0,
+            "text": "Compromissos definidos; exceções parciais não dispensam demais artefatos",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "P3-D03",
+            "lane": 1,
+            "text": "O trabalho está sujeito à avaliação de disponibilidade?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "E3",
+            "lane": 1,
+            "text": "Fim do fluxo obrigatório: não aplicável; Phase-2 neste caso não detalhada [L4]",
+            "result": "",
+            "type": "event",
+            "inferred": false
+          },
+          {
+            "id": "C1",
+            "lane": 0,
+            "text": "Após aceite: continua em P3.2 — Phase-1",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          }
+        ],
+        "edges": [
+          {
+            "from": "E1",
+            "to": "P3-A01",
+            "label": ""
+          },
+          {
+            "from": "P3-A01",
+            "to": "P3-D01",
+            "label": ""
+          },
+          {
+            "from": "P3-D01",
+            "to": "P3-A02",
+            "label": "Sim"
+          },
+          {
+            "from": "P3-D01",
+            "to": "X2",
+            "label": "Não"
+          },
+          {
+            "from": "P3-A02",
+            "to": "P3-A03",
+            "label": ""
+          },
+          {
+            "from": "P3-A03",
+            "to": "P3-D02",
+            "label": ""
+          },
+          {
+            "from": "P3-D02",
+            "to": "X2",
+            "label": "Sim: exceções admitidas"
+          },
+          {
+            "from": "P3-D02",
+            "to": "X1",
+            "label": "Não"
+          },
+          {
+            "from": "X1",
+            "to": "E2",
+            "label": "Artigo rejeitado"
+          },
+          {
+            "from": "X2",
+            "to": "P3-D03",
+            "label": "Após definição das condições [I7]"
+          },
+          {
+            "from": "P3-D03",
+            "to": "E3",
+            "label": "Não"
+          },
+          {
+            "from": "P3-D03",
+            "to": "C1",
+            "label": "Sim"
+          },
+          {
+            "from": "X1",
+            "to": "P3-A01",
+            "label": "Exigência atendida: revisar declaração [I10]"
+          }
+        ]
+      },
+      {
+        "id": "P3.2",
+        "title": "Phase-1: disponibilidade obrigatória, quando aplicável",
+        "nodes": [
+          {
+            "id": "C2",
+            "lane": 0,
+            "text": "Entrada de P3.1 — artigo aceito sujeito à política",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          },
+          {
+            "id": "P3-A04",
+            "lane": 0,
+            "text": "Arquivar os artefatos comprometidos na declaração.",
+            "result": "Artefatos preservados.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A05",
+            "lane": 0,
+            "text": "Registrar a submissão e o link permanente no HotCRP.",
+            "result": "Candidatura registrada.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A06",
+            "lane": 2,
+            "text": "Examinar compromissos assumidos no artigo.",
+            "result": "Referência da avaliação.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A07",
+            "lane": 2,
+            "text": "Verificar disponibilidade pública e permanente.",
+            "result": "Evidências de disponibilidade.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A08",
+            "lane": 2,
+            "text": "Determinar conformidade com a política.",
+            "result": "Resultado da Phase-1.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-D04",
+            "lane": 2,
+            "text": "Os requisitos de disponibilidade foram atendidos no prazo?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "E4",
+            "lane": 1,
+            "text": "Fim: aceite revogado por descumprimento ou atraso",
+            "result": "",
+            "type": "event",
+            "inferred": false,
+            "output": true
+          },
+          {
+            "id": "P3-A09",
+            "lane": 2,
+            "text": "Atribuir Artifacts Available, quando aprovado.",
+            "result": "Reconhecimento de disponibilidade.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A10",
+            "lane": 0,
+            "text": "Incluir selo e link permanente no artigo final.",
+            "result": "Camera-ready do artigo.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-D05",
+            "lane": 0,
+            "text": "Os autores desejam participar da Phase-2?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "E5",
+            "lane": 0,
+            "text": "Fim: Available; sem avaliação técnica adicional",
+            "result": "",
+            "type": "event",
+            "inferred": false,
+            "output": true
+          },
+          {
+            "id": "C3",
+            "lane": 1,
+            "text": "Sim: continua em P3.3 — Phase-2",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          }
+        ],
+        "edges": [
+          {
+            "from": "C2",
+            "to": "P3-A04",
+            "label": ""
+          },
+          {
+            "from": "P3-A04",
+            "to": "P3-A05",
+            "label": ""
+          },
+          {
+            "from": "P3-A05",
+            "to": "P3-A06",
+            "label": ""
+          },
+          {
+            "from": "P3-A06",
+            "to": "P3-A07",
+            "label": ""
+          },
+          {
+            "from": "P3-A07",
+            "to": "P3-A08",
+            "label": ""
+          },
+          {
+            "from": "P3-A08",
+            "to": "P3-D04",
+            "label": ""
+          },
+          {
+            "from": "P3-D04",
+            "to": "E4",
+            "label": "Não"
+          },
+          {
+            "from": "P3-D04",
+            "to": "P3-A09",
+            "label": "Sim"
+          },
+          {
+            "from": "P3-A09",
+            "to": "P3-A10",
+            "label": ""
+          },
+          {
+            "from": "P3-A10",
+            "to": "P3-D05",
+            "label": "Camera-ready do artigo"
+          },
+          {
+            "from": "P3-D05",
+            "to": "E5",
+            "label": "Não"
+          },
+          {
+            "from": "P3-D05",
+            "to": "C3",
+            "label": "Sim"
+          }
+        ]
+      },
+      {
+        "id": "P3.3",
+        "title": "Phase-2: preparação, distribuição e kick the tires",
+        "nodes": [
+          {
+            "id": "C4",
+            "lane": 1,
+            "text": "Entrada de P3.2 — participação facultativa",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          },
+          {
+            "id": "P3-A11",
+            "lane": 1,
+            "text": "Reabrir as submissões para a segunda fase.",
+            "result": "HotCRP disponível para atualização.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A12",
+            "lane": 0,
+            "text": "Selecionar os selos adicionais pretendidos.",
+            "result": "Escopo técnico definido.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A13",
+            "lane": 0,
+            "text": "Preparar ou atualizar o pacote do artefato.",
+            "result": "Artefato preparado.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A14",
+            "lane": 0,
+            "text": "Elaborar o apêndice de avaliação.",
+            "result": "Roteiro de avaliação.",
+            "type": "activity",
+            "inferred": false,
+            "document": true
+          },
+          {
+            "id": "P3-A15",
+            "lane": 0,
+            "text": "Atualizar a submissão existente.",
+            "result": "Candidatura complementar.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A16",
+            "lane": 2,
+            "text": "Indicar preferências e conflitos de interesse (bidding).",
+            "result": "Informações para distribuição.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A17",
+            "lane": 1,
+            "text": "Atribuir artefatos aos avaliadores (assignment).",
+            "result": "Tarefas de revisão.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A18",
+            "lane": 2,
+            "text": "Examinar documentação, dependências e acesso.",
+            "result": "Diagnóstico preliminar.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A19",
+            "lane": 2,
+            "text": "Verificar viabilidade da avaliação (kick the tires).",
+            "result": "Ambiente e recursos verificados.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-D06",
+            "lane": 2,
+            "text": "Existem impedimentos na verificação preliminar?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P3-A20",
+            "lane": 2,
+            "text": "Comunicar problemas preliminares.",
+            "result": "Pendências registradas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A21",
+            "lane": 0,
+            "text": "Solucionar problemas preliminares, quando possível.",
+            "result": "Condições de avaliação ajustadas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "C5",
+            "lane": 2,
+            "text": "Continua em P3.4 — avaliação com evidências disponíveis [I8]",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          }
+        ],
+        "edges": [
+          {
+            "from": "C4",
+            "to": "P3-A11",
+            "label": "Após camera-ready do artigo"
+          },
+          {
+            "from": "P3-A11",
+            "to": "P3-A12",
+            "label": ""
+          },
+          {
+            "from": "P3-A12",
+            "to": "P3-A13",
+            "label": ""
+          },
+          {
+            "from": "P3-A13",
+            "to": "P3-A14",
+            "label": ""
+          },
+          {
+            "from": "P3-A14",
+            "to": "P3-A15",
+            "label": ""
+          },
+          {
+            "from": "P3-A15",
+            "to": "P3-A16",
+            "label": ""
+          },
+          {
+            "from": "P3-A16",
+            "to": "P3-A17",
+            "label": ""
+          },
+          {
+            "from": "P3-A17",
+            "to": "P3-A18",
+            "label": ""
+          },
+          {
+            "from": "P3-A18",
+            "to": "P3-A19",
+            "label": ""
+          },
+          {
+            "from": "P3-A19",
+            "to": "P3-D06",
+            "label": ""
+          },
+          {
+            "from": "P3-D06",
+            "to": "P3-A20",
+            "label": "Sim"
+          },
+          {
+            "from": "P3-D06",
+            "to": "C5",
+            "label": "Não"
+          },
+          {
+            "from": "P3-A20",
+            "to": "P3-A21",
+            "label": ""
+          },
+          {
+            "from": "P3-A21",
+            "to": "P3-A19",
+            "label": "Correção no prazo: verificar [I8]"
+          },
+          {
+            "from": "P3-A21",
+            "to": "C5",
+            "label": "Sem correção viável no prazo [I8]"
+          }
+        ]
+      },
+      {
+        "id": "P3.4",
+        "title": "Phase-2: revisão cooperativa e pareceres",
+        "nodes": [
+          {
+            "id": "C6",
+            "lane": 2,
+            "text": "Entrada de P3.3",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          },
+          {
+            "id": "P3-I01",
+            "lane": 2,
+            "text": "Functional solicitado? [I4]",
+            "type": "gateway",
+            "result": "",
+            "inferred": true
+          },
+          {
+            "id": "P3-A22",
+            "lane": 2,
+            "text": "Avaliar critérios de funcionalidade, quando solicitado.",
+            "result": "Evidências funcionais.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-I02",
+            "lane": 2,
+            "text": "Reproduced solicitado? [I4]",
+            "type": "gateway",
+            "result": "",
+            "inferred": true
+          },
+          {
+            "id": "P3-A23",
+            "lane": 2,
+            "text": "Avaliar reprodução das principais reivindicações, quando solicitado.",
+            "result": "Evidências experimentais.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-D07",
+            "lane": 2,
+            "text": "Foram solicitados esclarecimentos ou melhorias?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P3-A24",
+            "lane": 2,
+            "text": "Solicitar esclarecimentos e melhorias.",
+            "result": "Feedback técnico.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A25",
+            "lane": 0,
+            "text": "Atualizar artefato e documentação.",
+            "result": "Nova versão submetida.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-D08",
+            "lane": 2,
+            "text": "As alterações foram realizadas dentro do prazo?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P3-A26",
+            "lane": 2,
+            "text": "Reavaliar a versão atualizada.",
+            "result": "Evidências revisadas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-D09",
+            "lane": 2,
+            "text": "Os critérios do selo avaliado foram atendidos?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "X3",
+            "lane": 2,
+            "text": "Propor concessão do selo atual",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "X4",
+            "lane": 2,
+            "text": "Propor não concessão do selo atual",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "P3-A27",
+            "lane": 2,
+            "text": "Elaborar e submeter pareceres individuais.",
+            "result": "Propostas de atribuição de selos.",
+            "type": "activity",
+            "inferred": false,
+            "document": true
+          },
+          {
+            "id": "C7",
+            "lane": 2,
+            "text": "Continua em P3.5 — acordo e finalização",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          }
+        ],
+        "edges": [
+          {
+            "from": "P3-D07",
+            "to": "P3-A24",
+            "label": "Sim e janela aberta [I5]"
+          },
+          {
+            "from": "P3-D07",
+            "to": "P3-D09",
+            "label": "Não / encerrar revisão [I5]"
+          },
+          {
+            "from": "P3-A24",
+            "to": "P3-A25",
+            "label": ""
+          },
+          {
+            "from": "P3-A25",
+            "to": "P3-D08",
+            "label": ""
+          },
+          {
+            "from": "P3-D08",
+            "to": "P3-A26",
+            "label": "Sim"
+          },
+          {
+            "from": "P3-D08",
+            "to": "P3-D09",
+            "label": "Não: versão mais recente disponível"
+          },
+          {
+            "from": "P3-A26",
+            "to": "P3-D07",
+            "label": ""
+          },
+          {
+            "from": "P3-D09",
+            "to": "X3",
+            "label": "Sim"
+          },
+          {
+            "from": "P3-D09",
+            "to": "X4",
+            "label": "Não"
+          },
+          {
+            "from": "X3",
+            "to": "P3-A27",
+            "label": ""
+          },
+          {
+            "from": "X4",
+            "to": "P3-A27",
+            "label": ""
+          },
+          {
+            "from": "P3-A27",
+            "to": "P3-D09",
+            "label": "Outro selo solicitado [I6]"
+          },
+          {
+            "from": "P3-A27",
+            "to": "C7",
+            "label": "Todos julgados [I6]"
+          },
+          {
+            "from": "C6",
+            "to": "P3-I01",
+            "label": ""
+          },
+          {
+            "from": "P3-I01",
+            "to": "P3-A22",
+            "label": "Sim"
+          },
+          {
+            "from": "P3-I01",
+            "to": "P3-I02",
+            "label": "Não"
+          },
+          {
+            "from": "P3-A22",
+            "to": "P3-I02",
+            "label": ""
+          },
+          {
+            "from": "P3-I02",
+            "to": "P3-A23",
+            "label": "Sim"
+          },
+          {
+            "from": "P3-I02",
+            "to": "P3-D07",
+            "label": "Não"
+          },
+          {
+            "from": "P3-A23",
+            "to": "P3-D07",
+            "label": ""
+          }
+        ]
+      },
+      {
+        "id": "P3.5",
+        "title": "Phase-2: acordo, notificação e materiais finais",
+        "nodes": [
+          {
+            "id": "C8",
+            "lane": 2,
+            "text": "Entrada de P3.4 — pareceres individuais",
+            "result": "",
+            "type": "connector",
+            "inferred": false
+          },
+          {
+            "id": "P3-D10",
+            "lane": 2,
+            "text": "Existem divergências entre os avaliadores?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "P3-A28",
+            "lane": 2,
+            "text": "Discutir e acordar decisões sobre os selos.",
+            "result": "Decisões consolidadas.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "X5",
+            "lane": 2,
+            "text": "Consolidar propostas sem divergência [I9]",
+            "result": "",
+            "type": "auxiliary",
+            "inferred": true
+          },
+          {
+            "id": "P3-A29",
+            "lane": 1,
+            "text": "Notificar autores e liberar pareceres.",
+            "result": "Resultado comunicado.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-D11",
+            "lane": 1,
+            "text": "Foi concedido pelo menos um selo adicional?",
+            "result": "",
+            "type": "decision",
+            "inferred": false
+          },
+          {
+            "id": "E6",
+            "lane": 1,
+            "text": "Fim: sem selos adicionais; permanece resultado da Phase-1",
+            "result": "",
+            "type": "event",
+            "inferred": false,
+            "output": true
+          },
+          {
+            "id": "P3-A30",
+            "lane": 0,
+            "text": "Incorporar recomendações finais, quando pertinente.",
+            "result": "Versão final preparada.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A31",
+            "lane": 0,
+            "text": "Arquivar a versão final do artefato.",
+            "result": "Referência persistente final.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "P3-A32",
+            "lane": 0,
+            "text": "Submeter apêndice final com os selos concedidos.",
+            "result": "Camera-ready do artefato.",
+            "type": "activity",
+            "inferred": false,
+            "document": true
+          },
+          {
+            "id": "P3-A33",
+            "lane": 1,
+            "text": "Disponibilizar referências e resultados finais.",
+            "result": "Reconhecimento publicado.",
+            "type": "activity",
+            "inferred": false
+          },
+          {
+            "id": "E7",
+            "lane": 1,
+            "text": "Fim: selos adicionais, versão arquivada e apêndice final publicados",
+            "result": "",
+            "type": "event",
+            "inferred": false,
+            "output": true
+          }
+        ],
+        "edges": [
+          {
+            "from": "C8",
+            "to": "P3-D10",
+            "label": ""
+          },
+          {
+            "from": "P3-D10",
+            "to": "P3-A28",
+            "label": "Sim"
+          },
+          {
+            "from": "P3-D10",
+            "to": "X5",
+            "label": "Não"
+          },
+          {
+            "from": "P3-A28",
+            "to": "P3-A29",
+            "label": "Acordo; regra interna não presumida [L5]"
+          },
+          {
+            "from": "X5",
+            "to": "P3-A29",
+            "label": ""
+          },
+          {
+            "from": "P3-A29",
+            "to": "P3-D11",
+            "label": ""
+          },
+          {
+            "from": "P3-D11",
+            "to": "E6",
+            "label": "Não"
+          },
+          {
+            "from": "P3-D11",
+            "to": "P3-A30",
+            "label": "Sim"
+          },
+          {
+            "from": "P3-A30",
+            "to": "P3-A31",
+            "label": ""
+          },
+          {
+            "from": "P3-A31",
+            "to": "P3-A32",
+            "label": ""
+          },
+          {
+            "from": "P3-A32",
+            "to": "P3-A33",
+            "label": ""
+          },
+          {
+            "from": "P3-A33",
+            "to": "E7",
+            "label": ""
+          }
+        ]
+      }
+    ]
+  }
+]

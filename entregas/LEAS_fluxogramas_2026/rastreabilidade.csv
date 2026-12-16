@@ -1,0 +1,111 @@
+﻿ID,Prancha,Raia,Tipo,Texto,Resultado
+P1-A01,P1.1,Autores,activity,Identificar a trilha e as condições de participação.,Elegibilidade determinada.
+P1-D01,P1.1,Autores,decision,O trabalho pertence ao Salão de Ferramentas?,
+P1-D02,P1.1,Autores,decision,Os autores desejam participar?,
+P1-A02,P1.1,Autores,activity,Organizar e disponibilizar o artefato para avaliação.,Artefato acessível.
+P1-A03,P1.1,Autores,activity,Identificar os selos pretendidos.,Escopo definido.
+P1-A04,P1.1,Autores,activity,Elaborar o README obrigatório.,Documentação do artefato.
+P1-D03,P1.1,Autores,decision,Existem recursos específicos ou restrições?,
+P1-A05,P1.1,Autores,activity,"Elaborar apêndice, se necessário.",Informações complementares.
+P1-A06,P1.1,Autores,activity,Registrar o artefato no HotCRP.,Submissão registrada.
+P1-A07,P1.1,Coordenação,activity,Disponibilizar as submissões aos revisores designados.,Tarefas atribuídas.
+P1-A08,P1.2,Avaliadores / comitê,activity,Examinar artigo e documentação.,Contexto compreendido.
+P1-A09,P1.2,Avaliadores / comitê,activity,Preparar o ambiente necessário.,Ambiente compatível.
+P1-D04,P1.2,Avaliadores / comitê,decision,O selo está entre os solicitados?,
+P1-A10,P1.2,Avaliadores / comitê,activity,"Verificar critérios do SeloD, quando solicitado.",Evidências de disponibilidade.
+P1-A11,P1.2,Avaliadores / comitê,activity,"Verificar critérios do SeloF, quando solicitado.",Evidências de funcionalidade.
+P1-A12,P1.2,Avaliadores / comitê,activity,"Verificar critérios do SeloS, quando solicitado.",Evidências de sustentabilidade.
+P1-A13,P1.2,Avaliadores / comitê,activity,"Verificar critérios do SeloR, quando solicitado.",Evidências de reprodução.
+P1-D05,P1.2,Avaliadores / comitê,decision,Existem dúvidas durante a primeira rodada?,
+P1-A14,P1.2,Avaliadores / comitê,activity,"Solicitar esclarecimentos, quando necessário.",Questões registradas.
+P1-A15,P1.2,Autores,activity,Responder às solicitações dos revisores.,Informações complementares.
+P1-A16,P1.2,Avaliadores / comitê,activity,Elaborar e submeter o parecer inicial.,Parecer da primeira rodada.
+P1-A17,P1.3,Autores,activity,Examinar os pareceres recebidos.,Questionamentos identificados.
+P1-A18,P1.3,Autores,activity,"Esclarecer dúvidas e solucionar problemas, quando possível.",Respostas e soluções.
+P1-A19,P1.3,Autores,activity,Submeter a carta de rebuttal.,Resposta formal registrada.
+P1-A20,P1.3,Avaliadores / comitê,activity,Analisar pareceres iniciais e rebuttal.,Evidências reexaminadas.
+P1-A21,P1.3,Avaliadores / comitê,activity,Verificar o atendimento final aos critérios.,Julgamento por selo.
+P1-D06,P1.3,Avaliadores / comitê,decision,Os requisitos do selo foram atendidos ao final da revisão?,
+P1-A22,P1.3,Avaliadores / comitê,activity,Registrar decisões sobre atribuição dos selos.,Decisões finais.
+P1-D07,P1.3,Avaliadores / comitê,decision,Existem outros selos solicitados?,
+P1-A23,P1.3,Coordenação,activity,Consolidar e comunicar os resultados.,Resultado comunicado.
+P2-D01,P2.1,Autores,decision,Os autores desejam participar?,
+P2-A01,P2.1,Autores,activity,Identificar a modalidade de candidatura.,Modalidade definida.
+P2-D02,P2.1,Autores,decision,O trabalho foi aceito em trilha elegível do ICSE 2026?,
+P2-D03,P2.1,Autores,decision,O trabalho anterior é elegível para validação de resultados?,
+P2-A02,P2.2,Autores,activity,Selecionar os selos pretendidos.,Escopo de avaliação.
+P2-D04,P2.2,Autores,decision,O artefato é executável?,
+P2-D05,P2.2,Autores,decision,O artefato exige software ou ferramentas não triviais?,
+P2-A03,P2.2,Autores,activity,Preparar o artefato executável ou não executável.,Pacote preparado.
+P2-A04,P2.2,Autores,activity,Disponibilizar o artefato em repositório arquivístico.,Referência persistente.
+P2-A05,P2.2,Autores,activity,Elaborar documentação e licença.,Artefato documentado.
+P2-A06,P2.2,Autores,activity,Elaborar o resumo da candidatura.,Documento de submissão.
+P2-A07,P2.2,Autores,activity,Registrar a candidatura no HotCRP.,Registro inicial.
+P2-A08,P2.2,Autores,activity,Completar a submissão no prazo estabelecido.,Artefato submetido.
+P2-A09,P2.2,Coordenação,activity,Encaminhar a candidatura aos avaliadores.,Revisão atribuída.
+P2-A10,P2.3,Avaliadores / comitê,activity,Examinar artigo e documentação.,Contexto compreendido.
+P2-I01,P2.3,Avaliadores / comitê,gateway,Available solicitado? [I4],
+P2-A11,P2.3,Avaliadores / comitê,activity,"Verificar critérios de disponibilidade, quando solicitado.",Evidências de preservação.
+P2-I02,P2.3,Avaliadores / comitê,gateway,Reusable solicitado? [I4],
+P2-A12,P2.3,Avaliadores / comitê,activity,"Verificar funcionalidade, quando aplicável.",Evidências de funcionamento.
+P2-A13,P2.3,Avaliadores / comitê,activity,Verificar qualidade da documentação e da estrutura.,Evidências de reutilização.
+P2-D06,P2.3,Avaliadores / comitê,decision,Existem problemas que demandam intervenção dos autores?,
+P2-A14,P2.3,Avaliadores / comitê,activity,Solicitar esclarecimentos ou modificações.,Solicitações registradas.
+P2-A15,P2.3,Autores,activity,Responder e realizar modificações solicitadas.,Artefato ou documentação atualizados.
+P2-D07,P2.3,Avaliadores / comitê,decision,Os ajustes foram disponibilizados dentro do período de revisão?,
+P2-A16,P2.3,Avaliadores / comitê,activity,Reavaliar os elementos alterados.,Evidências atualizadas.
+P2-A17,P2.3,Avaliadores / comitê,activity,Determinar atendimento aos critérios aplicáveis.,Julgamento técnico.
+P2-D08,P2.3,Avaliadores / comitê,decision,Os critérios do selo pretendido foram atendidos?,
+P2-A18,P2.3,Avaliadores / comitê,activity,Consolidar o resultado da avaliação.,Resultado por candidatura.
+P2-A19,P2.3,Coordenação,activity,Notificar os autores.,Resultado comunicado.
+P2-A20,P2.4,Autores,activity,Identificar trabalho anterior elegível.,Publicação de referência.
+P2-A21,P2.4,Autores,activity,Identificar publicação independente de reprodução ou replicação.,Evidência científica externa.
+P2-A22,P2.4,Autores,activity,Elaborar e submeter a justificativa da candidatura.,Resumo fundamentado.
+P2-A23,P2.4,Avaliadores / comitê,activity,Examinar as evidências da candidatura.,Julgamento sobre validação.
+P2-A24,P2.4,Coordenação,activity,Consolidar e comunicar o resultado.,Decisão sobre reconhecimento.
+P3-A01,P3.1,Autores,activity,Elaborar a declaração de Ciência Aberta do artigo.,Compromissos de disponibilização.
+P3-D01,P3.1,Autores,decision,Existem restrições ao compartilhamento?,
+P3-A02,P3.1,Autores,activity,Apresentar justificativas para eventuais restrições.,Exceções fundamentadas.
+P3-A03,P3.1,Revisores científicos,activity,Examinar as justificativas apresentadas.,Condições de compartilhamento determinadas.
+P3-D02,P3.1,Revisores científicos,decision,A justificativa foi considerada suficiente?,
+P3-D03,P3.1,Coordenação,decision,O trabalho está sujeito à avaliação de disponibilidade?,
+P3-A04,P3.2,Autores,activity,Arquivar os artefatos comprometidos na declaração.,Artefatos preservados.
+P3-A05,P3.2,Autores,activity,Registrar a submissão e o link permanente no HotCRP.,Candidatura registrada.
+P3-A06,P3.2,Avaliadores / comitê,activity,Examinar compromissos assumidos no artigo.,Referência da avaliação.
+P3-A07,P3.2,Avaliadores / comitê,activity,Verificar disponibilidade pública e permanente.,Evidências de disponibilidade.
+P3-A08,P3.2,Avaliadores / comitê,activity,Determinar conformidade com a política.,Resultado da Phase-1.
+P3-D04,P3.2,Avaliadores / comitê,decision,Os requisitos de disponibilidade foram atendidos no prazo?,
+P3-A09,P3.2,Avaliadores / comitê,activity,"Atribuir Artifacts Available, quando aprovado.",Reconhecimento de disponibilidade.
+P3-A10,P3.2,Autores,activity,Incluir selo e link permanente no artigo final.,Camera-ready do artigo.
+P3-D05,P3.2,Autores,decision,Os autores desejam participar da Phase-2?,
+P3-A11,P3.3,Coordenação,activity,Reabrir as submissões para a segunda fase.,HotCRP disponível para atualização.
+P3-A12,P3.3,Autores,activity,Selecionar os selos adicionais pretendidos.,Escopo técnico definido.
+P3-A13,P3.3,Autores,activity,Preparar ou atualizar o pacote do artefato.,Artefato preparado.
+P3-A14,P3.3,Autores,activity,Elaborar o apêndice de avaliação.,Roteiro de avaliação.
+P3-A15,P3.3,Autores,activity,Atualizar a submissão existente.,Candidatura complementar.
+P3-A16,P3.3,Avaliadores / comitê,activity,Indicar preferências e conflitos de interesse (bidding).,Informações para distribuição.
+P3-A17,P3.3,Coordenação,activity,Atribuir artefatos aos avaliadores (assignment).,Tarefas de revisão.
+P3-A18,P3.3,Avaliadores / comitê,activity,"Examinar documentação, dependências e acesso.",Diagnóstico preliminar.
+P3-A19,P3.3,Avaliadores / comitê,activity,Verificar viabilidade da avaliação (kick the tires).,Ambiente e recursos verificados.
+P3-D06,P3.3,Avaliadores / comitê,decision,Existem impedimentos na verificação preliminar?,
+P3-A20,P3.3,Avaliadores / comitê,activity,Comunicar problemas preliminares.,Pendências registradas.
+P3-A21,P3.3,Autores,activity,"Solucionar problemas preliminares, quando possível.",Condições de avaliação ajustadas.
+P3-I01,P3.4,Avaliadores / comitê,gateway,Functional solicitado? [I4],
+P3-A22,P3.4,Avaliadores / comitê,activity,"Avaliar critérios de funcionalidade, quando solicitado.",Evidências funcionais.
+P3-I02,P3.4,Avaliadores / comitê,gateway,Reproduced solicitado? [I4],
+P3-A23,P3.4,Avaliadores / comitê,activity,"Avaliar reprodução das principais reivindicações, quando solicitado.",Evidências experimentais.
+P3-D07,P3.4,Avaliadores / comitê,decision,Foram solicitados esclarecimentos ou melhorias?,
+P3-A24,P3.4,Avaliadores / comitê,activity,Solicitar esclarecimentos e melhorias.,Feedback técnico.
+P3-A25,P3.4,Autores,activity,Atualizar artefato e documentação.,Nova versão submetida.
+P3-D08,P3.4,Avaliadores / comitê,decision,As alterações foram realizadas dentro do prazo?,
+P3-A26,P3.4,Avaliadores / comitê,activity,Reavaliar a versão atualizada.,Evidências revisadas.
+P3-D09,P3.4,Avaliadores / comitê,decision,Os critérios do selo avaliado foram atendidos?,
+P3-A27,P3.4,Avaliadores / comitê,activity,Elaborar e submeter pareceres individuais.,Propostas de atribuição de selos.
+P3-D10,P3.5,Avaliadores / comitê,decision,Existem divergências entre os avaliadores?,
+P3-A28,P3.5,Avaliadores / comitê,activity,Discutir e acordar decisões sobre os selos.,Decisões consolidadas.
+P3-A29,P3.5,Coordenação,activity,Notificar autores e liberar pareceres.,Resultado comunicado.
+P3-D11,P3.5,Coordenação,decision,Foi concedido pelo menos um selo adicional?,
+P3-A30,P3.5,Autores,activity,"Incorporar recomendações finais, quando pertinente.",Versão final preparada.
+P3-A31,P3.5,Autores,activity,Arquivar a versão final do artefato.,Referência persistente final.
+P3-A32,P3.5,Autores,activity,Submeter apêndice final com os selos concedidos.,Camera-ready do artefato.
+P3-A33,P3.5,Coordenação,activity,Disponibilizar referências e resultados finais.,Reconhecimento publicado.
