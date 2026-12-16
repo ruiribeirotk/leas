@@ -47,12 +47,12 @@ Estudei as diretrizes de avaliação de artefatos do **SBSeg 2026**, do **ICSE 2
 
 ### Avaliação dos artefatos do AdminForge com três LLMs
 
-Usei o mesmo prompt no **ChatGPT**, no **Copilot** e no **Claude** para avaliar os artefatos do AdminForge segundo os critérios do SBSeg 2026 para os selos de **Artefatos Funcionais (F)** e **Experimentos Reprodutíveis (R)**. Comparei os pareceres com a documentação, os scripts, as execuções e os selos concedidos pelo evento. Os três pareceres foram favoráveis aos dois selos na análise documental. A verificação prática teve alcances diferentes e ficou sem novas medições do benchmark de desempenho.
+Usei o mesmo prompt no **ChatGPT** (GPT-6.2 Sol, esforço médio), no **Copilot** (GPT-5 chat model, esforço não registrado) e no **Claude** (Sonnet 5.5, esforço médio) para avaliar os artefatos do AdminForge segundo os critérios do SBSeg 2026 para os selos de **Artefatos Funcionais (F)** e **Experimentos Reprodutíveis (R)**. Comparei os pareceres com a documentação, os scripts, as execuções e os selos concedidos pelo evento. Os três pareceres foram favoráveis aos dois selos na análise documental. A verificação prática teve alcances diferentes e ficou sem novas medições do benchmark de desempenho.
 
 [Relatório da primeira rodada (PDF)](entregas/tarefa-7.pdf)
 
 ### Segunda rodada de avaliação e comparação entre configurações
 
-Repeti a avaliação com o mesmo prompt e alterei a versão do modelo, o esforço de inferência ou ambos, conforme a plataforma. Comparei os seis pareceres para verificar se essas mudanças afetavam as recomendações, as justificativas e a correspondência com as evidências do artefato, as execuções e os selos oficiais. As recomendações documentais permaneceram estáveis, enquanto a profundidade das verificações e as justificativas variaram. O benchmark seguiu sem novas medições. Com um parecer por configuração e diferenças entre ambientes, a comparação não permitiu isolar o efeito da versão ou do esforço de inferência.
+Repeti a avaliação com o mesmo prompt usando **ChatGPT** (GPT-6.2 Astra, esforço médio), **Copilot** (GPT-5.6, esforço alto) e **Claude** (Opus 5.5, esforço médio). Comparei os seis pareceres para verificar se essas mudanças afetavam as recomendações, as justificativas e a correspondência com as evidências do artefato, as execuções e os selos oficiais. As recomendações documentais permaneceram estáveis, enquanto a profundidade das verificações e as justificativas variaram. O benchmark seguiu sem novas medições. Com um parecer por configuração e diferenças entre ambientes, a comparação não permitiu isolar o efeito da versão ou do esforço de inferência.
 
 [Relatório consolidado das duas rodadas (PDF)](entregas/tarefa-8.pdf)
