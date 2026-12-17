@@ -58,3 +58,5 @@ Repeti a avaliação com o mesmo prompt usando **ChatGPT** (GPT-6.2 Astra, esfor
 ### Criação e publicação do site de entregas
 
 Criei e publiquei este site no **GitHub Pages** para reunir os trabalhos desenvolvidos ao longo do semestre. Organizei as entregas com descrições e links para as apresentações, os relatórios e os demais artefatos. Também incorporei um vídeo que resume o percurso da disciplina e as principais decisões tomadas durante o desenvolvimento e a avaliação dos trabalhos.
+
+[Repositório](https://github.com/ruiribeirotk/leas)
