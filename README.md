@@ -37,6 +37,12 @@ Desenvolvi o KeyAudit para apoiar a revisão de chaves SSH autorizadas em contas
 
 [Repositório e demonstração offline](https://github.com/ruiribeirotk/keyaudit) · [Apresentação do KeyAudit (PDF)](entregas/keyaudit_slides4all/KeyAudit_Slides4All_Rui_10min.pdf) · [Música KeyAudit - De Quem É Essa Chave? (MP3)](entregas/keyaudit_slides4all/keyaudit-de-quem-eh-essa-chave.mp3) · [Letra Música KeyAudit - De Quem É Essa Chave? (TXT)](entregas/keyaudit_slides4all/keyaudit-de-quem-eh-essa-chave-letra.txt) · [Estilo Música KeyAudit - De Quem É Essa Chave? (TXT)](entregas/keyaudit_slides4all/keyaudit-de-quem-eh-essa-chave-estilo.txt)
 
+### Avaliação dos artefatos do KeyAudit com três LLMs
+
+Usei o mesmo prompt da avaliação do AdminForge para avaliar os artefatos do KeyAudit com **ChatGPT GPT-6.3 Astra Leve**, **Claude Haiku 5.5 Médio** e **Copilot GPT-6 Reasoning Rápido**. Apliquei os critérios do SBSeg 2026 para os selos de **Artefatos Funcionais (F)** e **Experimentos Reprodutíveis (R)**. Comparei os pareceres com a documentação do projeto e com uma execução independente da demonstração offline. O ChatGPT e o Claude executaram a demonstração e recomendaram o selo F para a funcionalidade verificada. O Copilot manteve a recomendação de F pendente após um bloqueio de acesso ao código. As três avaliações consideraram as evidências insuficientes para recomendar o selo R.
+
+[Relatório comparativo da avaliação do KeyAudit (PDF)](entregas/analise_comparativa_keyaudit_sbseg2026.pdf)
+
 ### Comparação dos processos de avaliação do SBSeg, ICSE e USENIX Security
 
 Estudei as diretrizes de avaliação de artefatos do **SBSeg 2026**, do **ICSE 2026** e do **USENIX Security 2026**. Modelei os três processos em fluxogramas e preparei um relatório e uma apresentação comparativa. A comparação mostrou como cada evento organiza a participação dos autores e avaliadores, em que momento são solicitadas evidências e como essas evidências sustentam as decisões sobre os selos.
