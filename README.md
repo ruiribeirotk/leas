@@ -41,7 +41,7 @@ Desenvolvi o KeyAudit para apoiar a revisão de chaves SSH autorizadas em contas
 
 Revisei as apresentações sobre artefatos de pesquisa para experimentos com participantes humanos, avaliação de artefatos na RE 2025 e o projeto KeyAudit com base nas recomendações do Slides4All. A revisão teve como foco a clareza da sequência de ideias, a legibilidade dos slides e a concisão dos textos. As versões revisadas já estão disponíveis nos links de cada entrega nesta página.
 
-[Apresentação Tarefa 1](https://ruiribeirotk.github.io/leas/entregas/apresentacao_slides4all_tarefa1.pdf) [Apresentação Tarefa 2](https://ruiribeirotk.github.io/leas/entregas/apresentacao_Slides4All_tarefa2.pdf) [Apresentação Tarefa 3](https://ruiribeirotk.github.io/leas/entregas/keyaudit_slides4all/KeyAudit_Slides4All_Rui_10min.pdf)
+[Apresentação Tarefa 1](https://ruiribeirotk.github.io/leas/entregas/apresentacao_slides4all_tarefa1.pdf) · [Apresentação Tarefa 2](https://ruiribeirotk.github.io/leas/entregas/apresentacao_Slides4All_tarefa2.pdf) · [Apresentação Tarefa 3](https://ruiribeirotk.github.io/leas/entregas/keyaudit_slides4all/KeyAudit_Slides4All_Rui_10min.pdf)
 
 ### Avaliação dos artefatos do KeyAudit com três LLMs
 
