@@ -15,9 +15,7 @@ O que uma pessoa precisa receber para conseguir usar um artefato de pesquisa e c
 
 ## O semestre em vídeo
 
-> **Espaço reservado para o vídeo animado de até 3 minutos.**
-
-<!-- Substituir o aviso acima pelo player incorporado ou pelo link do vídeo. -->
+<video src="https://github.com/user-attachments/assets/bcee8b35-fa12-40d5-a2aa-b2496aae1d7c" controls playsinline preload="metadata" width="100%" aria-label="Vídeo do semestre de LEAS"></video>
 
 ## Entregas da disciplina
 
