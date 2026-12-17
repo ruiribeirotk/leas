@@ -54,3 +54,7 @@ Usei o mesmo prompt no **ChatGPT** (GPT-6.2 Sol, esforço médio), no **Copilot*
 Repeti a avaliação com o mesmo prompt usando **ChatGPT** (GPT-6.2 Astra, esforço médio), **Copilot** (GPT-5.6, esforço alto) e **Claude** (Opus 5.5, esforço médio). Comparei os seis pareceres para verificar se essas mudanças afetavam as recomendações, as justificativas e a correspondência com as evidências do artefato, as execuções e os selos oficiais. As recomendações documentais permaneceram estáveis, enquanto a profundidade das verificações e as justificativas variaram. O benchmark seguiu sem novas medições. Com um parecer por configuração e diferenças entre ambientes, a comparação não permitiu isolar o efeito da versão ou do esforço de inferência.
 
 [Relatório consolidado das duas rodadas (PDF)](entregas/tarefa-8.pdf)
+
+### Criação e publicação do site de entregas
+
+Criei e publiquei este site no **GitHub Pages** para reunir os trabalhos desenvolvidos ao longo do semestre. Organizei as entregas com descrições e links para as apresentações, os relatórios e os demais artefatos. Também incorporei um vídeo que resume o percurso da disciplina e as principais decisões tomadas durante o desenvolvimento e a avaliação dos trabalhos.
